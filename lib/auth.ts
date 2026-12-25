@@ -9,13 +9,12 @@ import type { AuthEvent, User, UserRole } from "@/lib/types";
 
 const sessionCookieName = "apr_session";
 
-// Default workspace when no cookie is present
-const DEFAULT_COMPANY_CODE = "ARB" as const;
+// Single workspace: ANS Bearings
+const DEFAULT_COMPANY_CODE = "ANS" as const;
 const sessionDurationMs = 1000 * 60 * 60 * 24 * 14;
 const superAdminAccessEmails = [
   "superadmin@example.com",
-  "arbbearings.marketing@gmail.com",
-  "arb.lubricants1@gmail.com"
+  "arbbearings.marketing@gmail.com"
 ];
 
 type SessionMetadata = {
@@ -97,7 +96,7 @@ export async function registerUser(
   },
   explicitCompanyCode?: string
 ) {
-  const companyCode = explicitCompanyCode ? normalizeCompanyCode(explicitCompanyCode) : "ARB";
+  const companyCode = explicitCompanyCode ? normalizeCompanyCode(explicitCompanyCode) : DEFAULT_COMPANY_CODE;
   return updateDatabase(async (database) => {
     const existing = database.users.find(
       (user) => user.email.toLowerCase() === input.email.toLowerCase()
@@ -137,7 +136,7 @@ export async function registerUser(
 }
 
 export async function createSession(userId: string, metadata?: SessionMetadata, explicitCompanyCode?: string) {
-  const companyCode = explicitCompanyCode ? normalizeCompanyCode(explicitCompanyCode) : "ARB";
+  const companyCode = explicitCompanyCode ? normalizeCompanyCode(explicitCompanyCode) : DEFAULT_COMPANY_CODE;
   const token = randomBytes(32).toString("hex");
   const database = await readAuthDatabase(companyCode);
   const user = database.users.find((entry) => entry.id === userId);
@@ -179,7 +178,7 @@ export async function createSession(userId: string, metadata?: SessionMetadata, 
 }
 
 export async function destroySession(token: string, metadata?: SessionMetadata, explicitCompanyCode?: string) {
-  let companyCode: string = explicitCompanyCode || "ARB";
+  let companyCode: string = explicitCompanyCode || DEFAULT_COMPANY_CODE;
   if (!explicitCompanyCode) {
     try {
       const cookieStore = await cookies();
@@ -217,7 +216,7 @@ export async function destroySession(token: string, metadata?: SessionMetadata, 
 }
 
 export async function authenticateUser(email: string, password: string, explicitCompanyCode?: string) {
-  const companyCode = explicitCompanyCode ? normalizeCompanyCode(explicitCompanyCode) : "ARB";
+  const companyCode = explicitCompanyCode ? normalizeCompanyCode(explicitCompanyCode) : DEFAULT_COMPANY_CODE;
   const database = await readAuthDatabase(companyCode);
   const user = database.users.find((entry) => entry.email === email.trim().toLowerCase());
 

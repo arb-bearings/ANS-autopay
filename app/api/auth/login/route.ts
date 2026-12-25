@@ -11,7 +11,7 @@ export async function POST(request: Request) {
   const formData = await request.formData();
   const email = String(formData.get("email") || "").trim();
   const password = String(formData.get("password") || "");
-  const companyParam = String(formData.get("company") || "ARB").trim();
+  const companyParam = String(formData.get("company") || "ANS").trim();
   const companyCode = normalizeCompanyCode(companyParam);
 
   try {

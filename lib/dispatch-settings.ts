@@ -20,21 +20,12 @@ export function resolveDispatchSettings(
       isE164PhoneNumber(legacySmsSenderId) ? legacySmsSenderId : ""
     ].find((value) => value !== "") || "";
 
-  const isLubricants =
-    Boolean(settings?.ownerId?.toLowerCase().includes("lubricant")) ||
-    Boolean(settings?.senderEmail?.toLowerCase().includes("lubricant")) ||
-    Boolean(settings?.smtpUser?.toLowerCase().includes("lubricant"));
-
-  const defaultSmtpHost = (isLubricants && process.env.SMTP_LUBRICANTS_HOST) || process.env.SMTP_HOST || "smtp.gmail.com";
-  const defaultSmtpPort = (isLubricants && process.env.SMTP_LUBRICANTS_PORT)
-    ? Number(process.env.SMTP_LUBRICANTS_PORT)
-    : Number(process.env.SMTP_PORT || 465);
-  const defaultSmtpSecure = (isLubricants && process.env.SMTP_LUBRICANTS_SECURE !== undefined)
-    ? process.env.SMTP_LUBRICANTS_SECURE.toLowerCase() === "true"
-    : process.env.SMTP_SECURE?.toLowerCase() === "true";
-  const defaultSmtpUser = (isLubricants && process.env.SMTP_LUBRICANTS_USER) || process.env.SMTP_USER || "";
-  const defaultSmtpPass = (isLubricants && process.env.SMTP_LUBRICANTS_PASS) || process.env.SMTP_PASS || "";
-  const defaultSmtpFrom = (isLubricants && process.env.SMTP_LUBRICANTS_FROM) || process.env.SMTP_FROM || "";
+  const defaultSmtpHost = process.env.SMTP_HOST || "smtp.gmail.com";
+  const defaultSmtpPort = Number(process.env.SMTP_PORT || 465);
+  const defaultSmtpSecure = process.env.SMTP_SECURE?.toLowerCase() === "true";
+  const defaultSmtpUser = process.env.SMTP_USER || "";
+  const defaultSmtpPass = process.env.SMTP_PASS || "";
+  const defaultSmtpFrom = process.env.SMTP_FROM || "";
 
   return {
     ownerId: settings?.ownerId || "",

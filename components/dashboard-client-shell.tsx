@@ -5,6 +5,7 @@ import { useEffect, useState, useTransition } from "react";
 import type { Route } from "next";
 import { usePathname, useRouter } from "next/navigation";
 import type { ReactNode } from "react";
+import { resolveCompanyFullName } from "@/lib/company-workspace";
 
 const adminSections: Array<{
   href: Route;
@@ -53,8 +54,8 @@ export function DashboardClientShell({
   const visibleAdminSections = adminSections.filter(
     (item) => !item.superAdminOnly || userRole === "super_admin"
   );
-  const isLubricants = companyCode === "LUB";
-  const companyLabel = isLubricants ? "ARB Lubricants" : "ARB Bearings";
+  const companyLabel = "ANS Bearings";
+  const canonicalCompanyName = resolveCompanyFullName(companyCode);
   const navItems: Array<{ href: Route; label: string }> = [
     { href: "/dashboard", label: "Dashboard" },
     ...(isAdmin
@@ -105,15 +106,15 @@ export function DashboardClientShell({
           <div className="sidebar-brand">
             <span className="brand-mark sidebar-brand-mark" />
             <div className="sidebar-brand-copy">
-              <p className="eyebrow">Auto Payment Reminder</p>
-              <h2 className="sidebar-title">{companyName}</h2>
+              <p className="eyebrow">ANS Autopay</p>
+              <h2 className="sidebar-title">{canonicalCompanyName}</h2>
               <p className="muted-copy">Signed in as {userName}</p>
             </div>
           </div>
 
           {/* Company workspace active badge */}
           <div className="sidebar-company-badge-container">
-            <div className={`sidebar-company-badge ${isLubricants ? "is-lubricants" : "is-bearings"}`}>
+            <div className="sidebar-company-badge is-bearings">
               <span className="sidebar-company-dot" />
               <span className="sidebar-company-badge-name">{companyLabel}</span>
               <span className="sidebar-company-badge-pill">Workspace</span>
@@ -155,8 +156,8 @@ export function DashboardClientShell({
         <section className="hero-panel dashboard-hero-panel">
           <div className="dashboard-hero-copy">
             <div className="hero-eyebrow-row">
-              <p className="eyebrow">Workspace</p>
-              <span className={`company-hero-tag ${isLubricants ? "tag-lubricants" : "tag-bearings"}`}>
+              <p className="eyebrow">ANS Autopay</p>
+              <span className="company-hero-tag tag-bearings">
                 <span className="company-hero-dot" />
                 {companyLabel}
               </span>

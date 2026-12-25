@@ -43,7 +43,7 @@ export default async function ReminderStatusPage({ searchParams }: { searchParam
         <tbody>{result.rows.length === 0 ? <tr><td colSpan={6}>No reminders match these filters.</td></tr> : result.rows.map(row => <tr key={row.id}>
           <td>{dateTime(row.createdAt)}</td><td>{row.dealerName || row.dealerCode || "—"}<br /><small>{row.invoiceNumber || "No invoice reference"}</small></td>
           <td>{row.channel}<br />{row.recipient || "No recipient"}</td>
-          <td><strong style={{ color: row.status === "failed" ? "var(--danger, #b91c1c)" : undefined }}>{labels[row.status] || row.status}</strong></td>
+          <td><strong style={{ color: row.status === "failed" ? "var(--danger, #a82f3a)" : undefined }}>{labels[row.status] || row.status}</strong></td>
           <td>{dateTime(row.sentAt || row.attemptedAt)}</td>
           <td style={{ minWidth: 220, maxWidth: 440, whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>{row.failureReason || (
             row.status === "sent" ? "Accepted by provider." : row.status === "unknown" ? "No final result saved. Check the provider before trying again." : row.status === "sending" ? "Attempt in progress. Refresh to check its result." : row.status === "failed" ? "Failure reason was not saved by the older sender." : "No confirmed sending result has been saved."

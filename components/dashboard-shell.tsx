@@ -27,7 +27,7 @@ export function DashboardShell({
       title={title}
       description={description}
       companyName={companyName}
-      companyCode={companyCode ?? "ARB"}
+      companyCode={companyCode ?? "ANS"}
       userName={userName}
       isAdmin={isAdmin}
       userRole={userRole}

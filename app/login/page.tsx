@@ -2,13 +2,8 @@
 
 import Link from "next/link";
 import { PasswordInput } from "@/components/password-input";
-import { useState, useEffect, Suspense } from "react";
+import { Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-
-const COMPANIES = [
-  { code: "ARB", label: "ARB Bearings" },
-  { code: "LUB", label: "ARB Lubricants" }
-] as const;
 
 function StatusBannerInner() {
   const params = useSearchParams();
@@ -25,8 +20,6 @@ function StatusBannerInner() {
 }
 
 export default function LoginPage() {
-  const [activeCompany, setActiveCompany] = useState<"ARB" | "LUB">("ARB");
-
   return (
     <main className="auth-shell">
       <section className="auth-layout">
@@ -34,17 +27,17 @@ export default function LoginPage() {
           <Link href="/" className="brand-lockup">
             <span className="brand-mark" />
             <span className="brand-text">
-              <span className="brand-title">Auto Payment Reminder</span>
-              <span className="brand-subtitle">Finance workflow platform</span>
+              <span className="brand-title">ANS Autopay</span>
+              <span className="brand-subtitle">ANS Bearings finance platform</span>
             </span>
           </Link>
 
           <div className="auth-showcase-content">
             <p className="eyebrow">Welcome back</p>
-            <h1>Step into a cleaner reminder control room.</h1>
+            <h1>Step into the ANS Autopay reminder control room.</h1>
             <p>
-              Review dues, manage templates, and send with confidence from the same workspace your
-              team already knows.
+              Review ANS Bearings dues, manage templates, and send payment reminders with
+              confidence from one focused workspace.
             </p>
 
             <div className="auth-stat-grid">
@@ -67,36 +60,18 @@ export default function LoginPage() {
         </aside>
 
         <section className="auth-panel">
-          <p className="eyebrow">Login</p>
+          <p className="eyebrow">ANS Autopay Login</p>
           <h2>Access your reminder dashboard</h2>
           <p className="hero-copy">
-            Select your company workspace, then sign in with your credentials.
+            Sign in with your ANS Bearings credentials to continue.
           </p>
-
-          {/* Company Workspace Tabs */}
-          <div className="company-tabs" role="tablist" aria-label="Company workspace">
-            {COMPANIES.map((c) => (
-              <button
-                key={c.code}
-                type="button"
-                role="tab"
-                aria-selected={activeCompany === c.code}
-                className={`company-tab${activeCompany === c.code ? " is-active" : ""}`}
-                onClick={() => setActiveCompany(c.code)}
-              >
-                <span className="company-tab-dot" />
-                {c.label}
-              </button>
-            ))}
-          </div>
 
           <Suspense>
             <StatusBannerInner />
           </Suspense>
 
           <form action="/api/auth/login" method="post" className="form-stack">
-            {/* Hidden field carries the selected company to the server */}
-            <input type="hidden" name="company" value={activeCompany} />
+            <input type="hidden" name="company" value="ANS" />
 
             <label className="field">
               <span>Email</span>
@@ -109,7 +84,7 @@ export default function LoginPage() {
             </label>
 
             <button className="button full-width" type="submit">
-              Login to {COMPANIES.find((c) => c.code === activeCompany)?.label}
+              Login to ANS Autopay
             </button>
           </form>
 

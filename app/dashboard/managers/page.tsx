@@ -33,7 +33,7 @@ export default async function ManagersPage({
       title="Manager Directory"
       description="Manager profiles are automatically synced from your master database."
       companyName={user.companyName}
-      companyCode={user.companyCode || "ARB"}
+      companyCode={user.companyCode || "ANS"}
       userName={user.name}
       isAdmin
       userRole={user.role}

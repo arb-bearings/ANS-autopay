@@ -1,0 +1,857 @@
+{
+  "filename": "UPDATED DEALER FINAL SHEET 17.11.2026 upto 2627 (3).xls",
+  "rows": 633,
+  "importedContacts": 633,
+  "duplicateCodes": [
+    {
+      "code": "d26936",
+      "rows": 2,
+      "names": [
+        "Shiv Auto Spares"
+      ],
+      "managers": [
+        "ST001 ARIF KHAN"
+      ],
+      "emails": [
+        "rajeevrajani777@gmail.com"
+      ]
+    },
+    {
+      "code": "d26957",
+      "rows": 2,
+      "names": [
+        "Seema General Stores",
+        "M/S. Seema General Stores"
+      ],
+      "managers": [
+        "ST001 ARIF KHAN"
+      ],
+      "emails": [
+        "aniljain500123@gmail.com"
+      ]
+    },
+    {
+      "code": "d26943",
+      "rows": 2,
+      "names": [
+        "Jcoimpex Distributors Private Limited",
+        "Jcoimpex Distributors Pvt. Ltd."
+      ],
+      "managers": [
+        "ST001 ARIF KHAN"
+      ],
+      "emails": [
+        "info@jcoimpex.com"
+      ]
+    },
+    {
+      "code": "d26958",
+      "rows": 2,
+      "names": [
+        "Bearing House Katni"
+      ],
+      "managers": [
+        "ST001 ARIF KHAN",
+        "ST002 GOURAV KUMAR YAGNIK"
+      ],
+      "emails": [
+        "kbtbearings@yahoo.com"
+      ]
+    },
+    {
+      "code": "d26952",
+      "rows": 2,
+      "names": [
+        "Raghuwanshi Automobiles"
+      ],
+      "managers": [
+        "ST002 GOURAV KUMAR YAGNIK"
+      ],
+      "emails": [
+        "raghuwanshitractors@yahoo.com"
+      ]
+    },
+    {
+      "code": "d26944",
+      "rows": 2,
+      "names": [
+        "Satnam Bearings",
+        "M/S. Satnam Bearings"
+      ],
+      "managers": [
+        "ST002 GOURAV KUMAR YAGNIK"
+      ],
+      "emails": [
+        "satnambearings@gmail.com"
+      ]
+    },
+    {
+      "code": "d26934",
+      "rows": 2,
+      "names": [
+        "Midland Auto Sales"
+      ],
+      "managers": [
+        "ST005 JAYANTI PARMAR"
+      ],
+      "emails": [
+        "midland4083@yahoo.in"
+      ]
+    },
+    {
+      "code": "d26933",
+      "rows": 2,
+      "names": [
+        "Zadap Enterprise",
+        "Zadap Enterprises"
+      ],
+      "managers": [
+        "ST005 JAYANTI PARMAR"
+      ],
+      "emails": [
+        "jehavicksrt@gmail.com"
+      ]
+    },
+    {
+      "code": "d26937",
+      "rows": 2,
+      "names": [
+        "Associated Bearing Co. Pvt. Ltd."
+      ],
+      "managers": [
+        "ST005 JAYANTI PARMAR"
+      ],
+      "emails": [
+        "abcpl1989@gmail.com"
+      ]
+    },
+    {
+      "code": "d26941",
+      "rows": 2,
+      "names": [
+        "Sunseed Solutions"
+      ],
+      "managers": [
+        "ST003 LEKHRAJ SHARMA"
+      ],
+      "emails": [
+        "aatifbulla@gmail.com",
+        "vishalraju.sharma@gmail.com"
+      ]
+    },
+    {
+      "code": "d23072",
+      "rows": 2,
+      "names": [
+        "Bearings And Accessories Coimbatore"
+      ],
+      "managers": [
+        "ST006 MUTHUKUMARAN.R"
+      ],
+      "emails": [
+        "bnacbe@yahoo.co.in"
+      ]
+    },
+    {
+      "code": "d26946",
+      "rows": 2,
+      "names": [
+        "Udai Trading Company"
+      ],
+      "managers": [
+        "ST004 NILAKAR RAJAN GHOSH"
+      ],
+      "emails": [
+        "udaitradingcompany2017@gmail.com"
+      ]
+    },
+    {
+      "code": "d26938",
+      "rows": 2,
+      "names": [
+        "Ashok Auto Agency"
+      ],
+      "managers": [
+        "ST004 NILAKAR RAJAN GHOSH"
+      ],
+      "emails": [
+        "ashokauto.ghy@gmail.com",
+        "ashakauto.ghy@gmail.com"
+      ]
+    },
+    {
+      "code": "d26987",
+      "rows": 2,
+      "names": [
+        "Ridhi Sidhi Automobiles",
+        "RIDHI SIDHI AUTOMOBILES ( ARB)"
+      ],
+      "managers": [
+        "ST015 PRAKASH SINHA",
+        "ST008 RAMCHANDRA"
+      ],
+      "emails": [
+        "shailesh2445@gmail.com"
+      ]
+    },
+    {
+      "code": "d26939",
+      "rows": 2,
+      "names": [
+        "Shree Maruti Traders"
+      ],
+      "managers": [
+        "ST008 RAMCHANDRA"
+      ],
+      "emails": [
+        "motorsshreemaruti@gmail.com"
+      ]
+    },
+    {
+      "code": "d26940",
+      "rows": 2,
+      "names": [
+        "Vishal Auto Spare",
+        "Vishal Auto Spares"
+      ],
+      "managers": [
+        "ST009 SANJAY KUMAR"
+      ],
+      "emails": [
+        "vishalraju.sharma@gmail.com"
+      ]
+    },
+    {
+      "code": "d26961",
+      "rows": 2,
+      "names": [
+        "Kay Kay Engineering Co",
+        "Kay Kay Engineering"
+      ],
+      "managers": [
+        "ST016 SUDHAKAR GAUR MH"
+      ],
+      "emails": [
+        "kaykayengineering@gmail.com"
+      ]
+    },
+    {
+      "code": "d26953",
+      "rows": 2,
+      "names": [
+        "Gajanan Service Center"
+      ],
+      "managers": [
+        "ST016 SUDHAKAR GAUR MH"
+      ],
+      "emails": [
+        "gajananvidhya123@gmail.com"
+      ]
+    },
+    {
+      "code": "d26955",
+      "rows": 2,
+      "names": [
+        "Janta Electricals",
+        "Janta  Electricals"
+      ],
+      "managers": [
+        "ST013 VIPIN SHARMA"
+      ],
+      "emails": [
+        "scgit100@gmail.com"
+      ]
+    },
+    {
+      "code": "d26956",
+      "rows": 2,
+      "names": [
+        "Jharkhand Auto"
+      ],
+      "managers": [
+        "ST013 VIPIN SHARMA"
+      ],
+      "emails": [
+        "mahtabansari0512@gmail.com"
+      ]
+    },
+    {
+      "code": "d26945",
+      "rows": 2,
+      "names": [
+        "Kushawaha Tractor"
+      ],
+      "managers": [
+        "ST013 VIPIN SHARMA"
+      ],
+      "emails": [
+        "kushwaha.piro@gmail.com"
+      ]
+    },
+    {
+      "code": "d261028",
+      "rows": 2,
+      "names": [
+        "M/S. Shaukat Auto Service",
+        "Shaukat Auto Service"
+      ],
+      "managers": [
+        "ST013 VIPIN SHARMA"
+      ],
+      "emails": [
+        "shokatautoservice80@gmail.com"
+      ]
+    }
+  ],
+  "managerConflicts": [
+    {
+      "code": "st004",
+      "identities": [
+        "BHASIN SIR gsbhasin@arb-bearings.com",
+        "NILAKAR RAJAN GHOSH nilakar@arb-bearings.com"
+      ]
+    }
+  ],
+  "mismatches": [
+    {
+      "code": "D26958",
+      "name": "Bearing House Katni",
+      "expected": "ST001 ARIF KHAN",
+      "actual": "ST002 GOURAV KUMAR YAGNIK"
+    },
+    {
+      "code": "D23439",
+      "name": "Shree Jagdamba Trading Co",
+      "expected": "ST014 BHASIN SIR",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D26960 C",
+      "name": "MAYUR SALES AGENCY",
+      "expected": "ST005 JAYANTI PARMAR",
+      "actual": "ST005 JAYANTI PARMAR"
+    },
+    {
+      "code": "D26999",
+      "name": "Kundan Hydro (Gangtok)",
+      "expected": " N K JHA",
+      "actual": "n-k-jha N K JHA"
+    },
+    {
+      "code": "D23107",
+      "name": "Dd Auto Parts",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D23348",
+      "name": "Precission Engineering Works",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D23515",
+      "name": "Techno India",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D23524",
+      "name": "Ubh Industries",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D23416",
+      "name": "Sdm Automobiles New",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D26946",
+      "name": "Udai Trading Company",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D26938",
+      "name": "Ashok Auto Agency",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D25840",
+      "name": "P.K. Sons Agricultural Goods",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D26938",
+      "name": "Ashok Auto Agency",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D26946",
+      "name": "Udai Trading Company",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D26967",
+      "name": "L A and Co Automobiles Private Limited",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D26971",
+      "name": "Shree Hari Automotive",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D26979",
+      "name": "Kamla Marketing",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D261023",
+      "name": "Roshni Auto Agency",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D261032",
+      "name": "TECHNO (INDIA) ENERGY SERVICES LLP",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D23307",
+      "name": "Necon Engineering Co.",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D23071",
+      "name": "Bearing Trading Company",
+      "expected": "ST014 BHASIN SIR",
+      "actual": "ST007 RAHUL SRIVASTAV"
+    },
+    {
+      "code": "D23540",
+      "name": "Vijay Sales Corporation Raipur",
+      "expected": "ST014 BHASIN SIR",
+      "actual": "ST007 RAHUL SRIVASTAV"
+    },
+    {
+      "code": "D24737",
+      "name": "Shubhkamna Auto Agencies Pvt Ltd",
+      "expected": "ST014 BHASIN SIR",
+      "actual": "ST007 RAHUL SRIVASTAV"
+    },
+    {
+      "code": "D24760",
+      "name": "Shri Bhagwan Auto Distributors",
+      "expected": "ST014 BHASIN SIR",
+      "actual": "ST007 RAHUL SRIVASTAV"
+    },
+    {
+      "code": "D24729",
+      "name": "Raj Tractors",
+      "expected": "ST014 BHASIN SIR",
+      "actual": "ST007 RAHUL SRIVASTAV"
+    },
+    {
+      "code": "D26966",
+      "name": "Mahaveer Motors",
+      "expected": "ST014 BHASIN SIR",
+      "actual": "ST007 RAHUL SRIVASTAV"
+    },
+    {
+      "code": "D26987",
+      "name": "RIDHI SIDHI AUTOMOBILES ( ARB)",
+      "expected": "ST008 RAMCHANDRA",
+      "actual": "ST015 PRAKASH SINHA"
+    },
+    {
+      "code": "D261041",
+      "name": "M/S. USHA AUTO AGENCY",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D261049",
+      "name": "M/S. AJEET LUBES",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D261050",
+      "name": "M R AUTOMOBILES",
+      "expected": "ST004 NILAKAR RAJAN GHOSH",
+      "actual": "ST004 BHASIN SIR"
+    },
+    {
+      "code": "D261051 C",
+      "name": "PATHAK LUBRICANTS & SPARE PARTS",
+      "expected": "ST014 BHASIN SIR",
+      "actual": "ST014 BHASIN SIR"
+    }
+  ],
+  "overlaps": [
+    {
+      "code": "d26958",
+      "managers": [
+        "ST001 ARIF KHAN",
+        "ST002 GOURAV KUMAR YAGNIK"
+      ]
+    },
+    {
+      "code": "d23071",
+      "managers": [
+        "ST014 BHASIN SIR",
+        "ST007 RAHUL SRIVASTAV"
+      ]
+    },
+    {
+      "code": "d23439",
+      "managers": [
+        "ST014 BHASIN SIR",
+        "ST004 BHASIN SIR"
+      ]
+    },
+    {
+      "code": "d23540",
+      "managers": [
+        "ST014 BHASIN SIR",
+        "ST007 RAHUL SRIVASTAV"
+      ]
+    },
+    {
+      "code": "d24729",
+      "managers": [
+        "ST014 BHASIN SIR",
+        "ST007 RAHUL SRIVASTAV"
+      ]
+    },
+    {
+      "code": "d24737",
+      "managers": [
+        "ST014 BHASIN SIR",
+        "ST007 RAHUL SRIVASTAV"
+      ]
+    },
+    {
+      "code": "d24760",
+      "managers": [
+        "ST014 BHASIN SIR",
+        "ST007 RAHUL SRIVASTAV"
+      ]
+    },
+    {
+      "code": "d26966",
+      "managers": [
+        "ST014 BHASIN SIR",
+        "ST007 RAHUL SRIVASTAV"
+      ]
+    },
+    {
+      "code": "d26987",
+      "managers": [
+        "ST008 RAMCHANDRA",
+        "ST015 PRAKASH SINHA"
+      ]
+    },
+    {
+      "code": "d261052",
+      "managers": [
+        "ST011 SUDHAKAR GAUR",
+        "ST016 SUDHAKAR GAUR MH"
+      ]
+    }
+  ],
+  "focus": [
+    {
+      "row": 23,
+      "code": "D26958",
+      "name": "Bearing House Katni",
+      "managerCode": "ST001",
+      "manager": "ARIF KHAN",
+      "email": "arif@arb-bearings.com",
+      "area": "HARSH BHOMIA"
+    },
+    {
+      "row": 47,
+      "code": "D23439",
+      "name": "Shree Jagdamba Trading Co",
+      "managerCode": "ST014",
+      "manager": "BHASIN SIR",
+      "email": "gsbhasin@arb-bearings.com",
+      "area": ""
+    },
+    {
+      "row": 48,
+      "code": "D26948",
+      "name": "Pankaj Sales",
+      "managerCode": "ST004",
+      "manager": "BHASIN SIR",
+      "email": "gsbhasin@arb-bearings.com",
+      "area": ""
+    },
+    {
+      "row": 49,
+      "code": "D26962",
+      "name": "Aggarwal Beairng Agencies",
+      "managerCode": "ST004",
+      "manager": "BHASIN SIR",
+      "email": "gsbhasin@arb-bearings.com",
+      "area": ""
+    },
+    {
+      "row": 50,
+      "code": "D26978",
+      "name": "M/S. Gir Raj Enterprises",
+      "managerCode": "ST004",
+      "manager": "BHASIN SIR",
+      "email": "gsbhasin@arb-bearings.com",
+      "area": ""
+    },
+    {
+      "row": 78,
+      "code": "D26958",
+      "name": "Bearing House Katni",
+      "managerCode": "ST002",
+      "manager": "GOURAV KUMAR YAGNIK",
+      "email": "G.yagnik@arb-bearings.com",
+      "area": "HARSH BHOMIA"
+    },
+    {
+      "row": 184,
+      "code": "D26941",
+      "name": "Sunseed Solutions",
+      "managerCode": "ST003",
+      "manager": "LEKHRAJ SHARMA",
+      "email": "lrsharma@arb-bearings.com",
+      "area": ""
+    },
+    {
+      "row": 185,
+      "code": "D26941",
+      "name": "Sunseed Solutions",
+      "managerCode": "ST003",
+      "manager": "LEKHRAJ SHARMA",
+      "email": "lrsharma@arb-bearings.com",
+      "area": ""
+    },
+    {
+      "row": 257,
+      "code": "D23107",
+      "name": "Dd Auto Parts",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 258,
+      "code": "D23348",
+      "name": "Precission Engineering Works",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 259,
+      "code": "D23515",
+      "name": "Techno India",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 260,
+      "code": "D23524",
+      "name": "Ubh Industries",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 261,
+      "code": "D23416",
+      "name": "Sdm Automobiles New",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 262,
+      "code": "D26946",
+      "name": "Udai Trading Company",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 263,
+      "code": "D26938",
+      "name": "Ashok Auto Agency",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 264,
+      "code": "D25840",
+      "name": "P.K. Sons Agricultural Goods",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 265,
+      "code": "D26938",
+      "name": "Ashok Auto Agency",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 266,
+      "code": "D26946",
+      "name": "Udai Trading Company",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 267,
+      "code": "D26967",
+      "name": "L A and Co Automobiles Private Limited",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 268,
+      "code": "D26971",
+      "name": "Shree Hari Automotive",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 269,
+      "code": "D26979",
+      "name": "Kamla Marketing",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 270,
+      "code": "D261023",
+      "name": "Roshni Auto Agency",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 271,
+      "code": "D261032",
+      "name": "TECHNO (INDIA) ENERGY SERVICES LLP",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 272,
+      "code": "D23307",
+      "name": "Necon Engineering Co.",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 281,
+      "code": "D26987",
+      "name": "Ridhi Sidhi Automobiles",
+      "managerCode": "ST015",
+      "manager": "PRAKASH SINHA",
+      "email": "prakash.pro@arb-bearings.com",
+      "area": ""
+    },
+    {
+      "row": 337,
+      "code": "D26987",
+      "name": "RIDHI SIDHI AUTOMOBILES ( ARB)",
+      "managerCode": "ST008",
+      "manager": "RAMCHANDRA",
+      "email": "rc_kar@arb-bearings.com",
+      "area": ""
+    },
+    {
+      "row": 622,
+      "code": "D261041",
+      "name": "M/S. USHA AUTO AGENCY",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 630,
+      "code": "D261049",
+      "name": "M/S. AJEET LUBES",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    },
+    {
+      "row": 631,
+      "code": "D261050",
+      "name": "M R AUTOMOBILES",
+      "managerCode": "ST004",
+      "manager": "NILAKAR RAJAN GHOSH",
+      "email": "nilakar@arb-bearings.com",
+      "area": "N K JHA"
+    }
+  ],
+  "managerProfiles": [
+    {
+      "code": "ST014",
+      "name": "BHASIN SIR",
+      "email": "gsbhasin@arb-bearings.com",
+      "dealers": 39
+    },
+    {
+      "code": "ST004",
+      "name": "BHASIN SIR",
+      "email": "gsbhasin@arb-bearings.com",
+      "dealers": 21
+    }
+  ],
+  "phoneHeaders": [
+    "PARTY MOBILE NO.",
+    "PARTY MOBILE NO. "
+  ],
+  "phonePopulated": 252
+}

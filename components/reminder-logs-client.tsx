@@ -371,7 +371,7 @@ export function ReminderLogsClient({
                 padding: "0.5rem 2rem 0.5rem 0.75rem",
                 borderRadius: "0.5rem",
                 width: "auto",
-                border: "1px solid rgba(22,43,82,0.15)"
+                border: "1px solid rgba(20,54,61,0.15)"
               }}
             >
               <option value="date-desc">Last Sent Date (Latest First)</option>
@@ -435,7 +435,7 @@ export function ReminderLogsClient({
                           display: "inline-flex",
                           alignItems: "center",
                           gap: "0.35rem",
-                          background: "rgba(22, 43, 82, 0.06)",
+                          background: "rgba(20, 54, 61, 0.06)",
                           padding: "0.25rem 0.65rem",
                           borderRadius: "0.45rem",
                           fontWeight: 600,
@@ -610,8 +610,8 @@ export function ReminderLogsClient({
                                         <div
                                           key={log.id}
                                           style={{
-                                            background: "rgba(22, 43, 82, 0.03)",
-                                            border: "1px solid rgba(22, 43, 82, 0.08)",
+                                            background: "rgba(20, 54, 61, 0.03)",
+                                            border: "1px solid rgba(20, 54, 61, 0.08)",
                                             borderRadius: "0.5rem",
                                             padding: "0.5rem 0.75rem",
                                             fontSize: "0.85rem"
@@ -701,7 +701,7 @@ export function ReminderLogsClient({
                                                 marginTop: "0.5rem",
                                                 padding: "0.5rem 0.75rem",
                                                 background: "#ffffff",
-                                                border: "1px solid rgba(22, 43, 82, 0.1)",
+                                                border: "1px solid rgba(20, 54, 61, 0.1)",
                                                 borderRadius: "0.35rem",
                                                 whiteSpace: "pre-wrap",
                                                 fontFamily: "monospace",
@@ -715,7 +715,7 @@ export function ReminderLogsClient({
                                                   <hr
                                                     style={{
                                                       border: 0,
-                                                      borderTop: "1px solid rgba(22, 43, 82, 0.08)",
+                                                      borderTop: "1px solid rgba(20, 54, 61, 0.08)",
                                                       margin: "0.25rem 0"
                                                     }}
                                                   />

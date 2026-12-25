@@ -602,10 +602,10 @@ async function resolveActiveCompanyCode(explicitCompanyCode?: string): Promise<C
   } catch {
     // cookies() may throw when called outside Next.js request lifecycle (e.g. standalone scripts)
   }
-  return "ARB";
+  return "ANS";
 }
 
-async function ensureDatabaseDocument(companyCode: CompanyCode = "ARB") {
+async function ensureDatabaseDocument(companyCode: CompanyCode = "ANS") {
   const database = await getMongoDatabase(companyCode);
   const collection = database.collection<StoredDatabaseDocument>(collectionName);
   const existing = await collection.findOne({ _id: documentId }, { projection: { _id: 1 } });
@@ -614,26 +614,19 @@ async function ensureDatabaseDocument(companyCode: CompanyCode = "ARB") {
     return collection;
   }
 
-  // If ARB, migrate from legacy app-db.json if available
-  const legacyDatabase = companyCode === "ARB" ? await readLegacyFileDatabase() : null;
-
-  // Initial database setup
-  let initialDb: AppDatabase = legacyDatabase || defaultDatabase;
-  if (companyCode === "LUB" && !legacyDatabase) {
-    const defaults = createDefaultRuleSet("company:arb-lubricants");
-    initialDb = {
-      ...defaultDatabase,
-      reminderRules: defaults.rules,
-      templates: defaults.templates,
-      dispatchSettings: [defaults.dispatchSettings],
-      cashDiscountPolicies: defaults.cashDiscountPolicies
-    };
-  }
+  // Initialize a fresh, isolated ANS Bearings database document
+  const defaults = createDefaultRuleSet("company:ans-bearings");
+  const initialDb: AppDatabase = {
+    ...defaultDatabase,
+    reminderRules: defaults.rules,
+    templates: defaults.templates,
+    dispatchSettings: [defaults.dispatchSettings],
+    cashDiscountPolicies: defaults.cashDiscountPolicies
+  };
 
   await collection.insertOne({
     _id: documentId,
     ...initialDb,
-    migratedFromFileAt: legacyDatabase ? new Date().toISOString() : undefined,
     updatedAt: new Date().toISOString()
   });
 
@@ -657,6 +650,7 @@ function migrateTemplates(db: AppDatabase): AppDatabase {
     "ARB Bearings Private Limited",
     "ANS Bearings Private Limited",
     "ANS Lubricants",
+    "ANS Lubricants Private Limited",
     "ARB Lubricants"
   ];
 

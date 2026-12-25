@@ -1,6 +1,6 @@
 import dns from "node:dns";
 import { MongoClient, type Db } from "mongodb";
-import { normalizeCompanyCode, type CompanyCode } from "@/lib/company-workspace";
+import { type CompanyCode } from "@/lib/company-workspace";
 
 // Ensure DNS SRV lookup works reliably across environments (e.g., local Windows ISP DNS)
 try {
@@ -40,12 +40,8 @@ function getClientPromise() {
   return global.__mongoClientPromise__;
 }
 
-export function getDatabaseNameForCompany(companyCode?: string): string {
-  const code = normalizeCompanyCode(companyCode || "");
-  if (code === "LUB") {
-    return process.env.MONGODB_DB_LUBRICANTS || "auto-payment-reminder-lubricants";
-  }
-  return process.env.MONGODB_DB || "auto-payment-reminder";
+export function getDatabaseNameForCompany(_companyCode?: string): string {
+  return process.env.MONGODB_DB || "ANS";
 }
 
 export async function getMongoDatabase(companyCode?: string): Promise<Db> {

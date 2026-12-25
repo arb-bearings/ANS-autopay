@@ -256,7 +256,7 @@ export function SendQueueButton({
               <p className="send-progress-count">
                 <strong>{sent}</strong> of <strong>{total}</strong> reminders sent
                 {failed > 0 && (
-                  <span style={{ color: "var(--danger, #e53e3e)", marginLeft: 8 }}>
+                  <span style={{ color: "var(--danger, #c9404b)", marginLeft: 8 }}>
                     ({failed} failed)
                   </span>
                 )}

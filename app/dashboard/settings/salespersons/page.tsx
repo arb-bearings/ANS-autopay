@@ -24,7 +24,7 @@ export default async function SalespersonPage({
       title="Manager configuration"
       description="Manage manager profiles, dealer-code mappings, and back office CC settings."
       companyName={user.companyName}
-      companyCode={user.companyCode || "ARB"}
+      companyCode={user.companyCode || "ANS"}
       userName={user.name}
       isAdmin
       userRole={user.role}
@@ -94,7 +94,7 @@ export default async function SalespersonPage({
             </label>
             <label className="field">
               <span>Back office CC email</span>
-              <input name="backOfficeEmail" type="email" placeholder="e.g. sales@arb-bearings.com" />
+              <input name="backOfficeEmail" type="email" placeholder="e.g. sales@ans-bearings.com" />
             </label>
             <label className="field">
               <span>Dealer codes</span>
@@ -210,7 +210,7 @@ export default async function SalespersonPage({
                   name="backOfficeEmail"
                   type="email"
                   defaultValue={editSalesperson.backOfficeEmail || ""}
-                  placeholder="e.g. sales@arb-bearings.com"
+                  placeholder="e.g. sales@ans-bearings.com"
                 />
               </label>
               <label className="field">

@@ -1,7 +1,8 @@
 import nodemailer from "nodemailer";
 import {
   filterSharedCompanyRecords,
-  getCompanyWorkspaceContextForUser
+  getCompanyWorkspaceContextForUser,
+  resolveCompanyFullName
 } from "@/lib/company-workspace";
 import { resolveDispatchSettings } from "@/lib/dispatch-settings";
 import { readDatabase } from "@/lib/storage";
@@ -133,6 +134,7 @@ export function buildDailyActivityReportHtml(input: {
     maxOverdueDays: number;
   }>;
   rules?: ReminderRule[];
+  companyName?: string;
 }) {
   const {
     day,
@@ -143,7 +145,8 @@ export function buildDailyActivityReportHtml(input: {
     failedLogs,
     topOutstanding,
     topOverdue,
-    rules
+    rules,
+    companyName = "ARB Bearings Private Limited"
   } = input;
   const reportDate = new Date(day);
   const currency = dues[0]?.currency || "INR";
@@ -596,7 +599,8 @@ export async function buildDailyActivityReport(user: ReportUser, reportDate = ne
       failedLogs,
       topOutstanding,
       topOverdue,
-      rules: database.reminderRules
+      rules: database.reminderRules,
+      companyName: resolveCompanyFullName(user.companyName)
     })
   };
 }
@@ -721,7 +725,8 @@ export function buildSalespersonSummaryHtml(
   name: string,
   dues: DueRecord[],
   sentLogs: ReminderLog[] = [],
-  rules?: ReminderRule[]
+  rules?: ReminderRule[],
+  companyName = "ARB Bearings Private Limited"
 ) {
   const currency = dues[0]?.currency || "INR";
   const today = new Date();
@@ -872,7 +877,7 @@ export function buildSalespersonSummaryHtml(
                     📎 <strong>PDF Report Attached:</strong> Please find all the details of each dealer in the PDF attached. This is an auto-generated email.
                   </div>
                   <div style="margin-top:12px;font-size:11px;color:#94a3b8;line-height:1.4;">
-                    ARB Auto Payment Reminder System • Automated Daily Management Report
+                    ${escapeHtml(companyName)} Auto Payment Reminder System • Automated Daily Management Report
                   </div>
                 </div>
 
@@ -993,7 +998,8 @@ export async function sendSalespersonSummaries(user: ReportUser, sentLogs: Remin
         name,
         records,
         salespersonLogs,
-        database.reminderRules
+        database.reminderRules,
+        resolveCompanyFullName(user.companyName)
       );
       reportGenerated = true;
 
@@ -1129,7 +1135,13 @@ export async function sendSalespersonSummaries(user: ReportUser, sentLogs: Remin
         [email],
         `Manager Outstanding & Aging Report - ${name}`,
         buildSalespersonSummaryText(name, records, salespersonLogs, database.reminderRules),
-        buildSalespersonSummaryHtml(name, records, salespersonLogs, database.reminderRules),
+        buildSalespersonSummaryHtml(
+          name,
+          records,
+          salespersonLogs,
+          database.reminderRules,
+          resolveCompanyFullName(user.companyName)
+        ),
         attachments,
         ccList
       );

@@ -47,8 +47,8 @@ export default function HomePage() {
         <Link href="/" className="brand-lockup">
           <span className="brand-mark" />
           <span className="brand-text">
-            <span className="brand-title">Auto Payment Reminder</span>
-            <span className="brand-subtitle">Collections operating system</span>
+            <span className="brand-title">ANS Autopay</span>
+            <span className="brand-subtitle">ANS Bearings collections platform</span>
           </span>
         </Link>
 
@@ -72,7 +72,7 @@ export default function HomePage() {
       <section id="home" className="landing-hero hero-frame">
         <div className="hero-copy-stack">
           <div>
-            <p className="eyebrow">Connect invoices with action</p>
+            <p className="eyebrow">ANS Autopay · ANS Bearings</p>
             <h1 className="landing-title">
               Turn scattered Excel reminders into a confident collections workflow.
             </h1>
@@ -106,7 +106,7 @@ export default function HomePage() {
                 <span />
                 <span />
               </div>
-              <span className="preview-url">workspace.auto-payment-reminder</span>
+              <span className="preview-url">ans-autopay.ans-bearings</span>
             </div>
 
             <div className="preview-grid">
@@ -277,11 +277,11 @@ export default function HomePage() {
           <div className="brand-lockup">
             <span className="brand-mark" />
             <span className="brand-text">
-              <span className="brand-title">Auto Payment Reminder</span>
-              <span className="brand-subtitle">Collections operating system</span>
+              <span className="brand-title">ANS Autopay</span>
+              <span className="brand-subtitle">ANS Bearings collections platform</span>
             </span>
           </div>
-          <p>Built for teams managing payment follow-ups with Excel-first workflows.</p>
+          <p>Built exclusively for ANS Bearings to manage payment follow-ups with Excel-first workflows.</p>
         </div>
 
         <div className="footer-links">

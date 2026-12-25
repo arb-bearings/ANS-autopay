@@ -4,6 +4,8 @@ import nodemailer from "nodemailer";
 import {
   filterSharedCompanyRecords,
   getCompanyWorkspaceContext,
+  normalizeCompanyCode,
+  resolveCompanyFullName,
   SUPPORTED_COMPANIES
 } from "@/lib/company-workspace";
 import { findMatchingMasterContact } from "@/lib/contact-matching";
@@ -233,7 +235,7 @@ function buildPaymentSummary(due: DueRecord, allDuesForDealer: DueRecord[]): Pay
 }
 
 function buildReplacements(context: ReminderContext, senderCompany: string) {
-  const actualSenderCompany = senderCompany || "ARB Bearings Private Limited";
+  const actualSenderCompany = senderCompany || "ANS Bearings Private Limited";
   const extracted = extractDealerCodeAndName(
     context.due.dealerCode || context.due.customerCode || "",
     context.due.companyName || ""
@@ -1327,7 +1329,7 @@ export async function generateRemindersForUser(ownerId: string, requestedDate?: 
           billAgeDays: oldestSelectedDueAge,
           paymentSummary: customPaymentSummary
         },
-        user?.companyName || "ARB Bearings Limited"
+        resolveCompanyFullName(normalizeCompanyCode(user?.companyName || "ANS"))
       );
 
       let effectiveTemplate = template;
@@ -1867,13 +1869,13 @@ export async function getEmailContentForLog(
   // Find sender company name from workspace users — resolve to the correct workspace company
   const workspaceUser = database.users.find((u: any) => u.companyName);
   const rawCompanyName = workspaceUser?.companyName || "";
-  // Match against SUPPORTED_COMPANIES to get canonical full name (ARB Bearings or ARB Lubricants)
+  // Resolve the active workspace to its current customer-facing company name.
   const matchedCompany = SUPPORTED_COMPANIES.find((c) =>
     rawCompanyName.toLowerCase().includes(c.code.toLowerCase()) ||
     rawCompanyName.toLowerCase().includes(c.slug.toLowerCase()) ||
     rawCompanyName.toLowerCase() === c.fullName.toLowerCase()
   );
-  const senderCompany = matchedCompany?.fullName || rawCompanyName || "ARB Bearings Private Limited";
+  const senderCompany = resolveCompanyFullName(normalizeCompanyCode(rawCompanyName || "ANS")) || matchedCompany?.fullName || rawCompanyName || "ANS Bearings Private Limited";
 
   const replacements = buildReplacements(
     { due, contact, rule, template, cdEvaluation, billAgeDays: log.billAgeDays, paymentSummary },

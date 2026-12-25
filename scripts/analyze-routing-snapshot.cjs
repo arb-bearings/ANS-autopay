@@ -1,0 +1,40 @@
+const fs = require('node:fs');
+const ts = require('typescript');
+const Module = require('node:module');
+require('tsconfig-paths').register({ baseUrl: process.cwd(), paths: { '@/*': ['./*'] } });
+require.extensions['.ts'] = (m, file) => m._compile(ts.transpileModule(fs.readFileSync(file, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true } }).outputText, file);
+const storagePath = require('node:path').resolve('lib/storage.ts');
+const storage = new Module(storagePath, module);
+storage.filename = storagePath; storage.paths = module.paths;
+storage._compile(ts.transpileModule(fs.readFileSync(storagePath, 'utf8') + '\nexport { normalizeDatabase };', { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true } }).outputText, storagePath);
+const { findMatchingMasterContact } = require('../lib/contact-matching.ts');
+const norm = v => String(v || '').trim().toLowerCase();
+const unique = a => [...new Set(a)];
+const groups = (rows, key) => { const m = new Map(); for (const r of rows) {const k=key(r);m.set(k,[...(m.get(k)||[]),r]);} return m; };
+const raw = (c, key) => c.raw?.[key] || '';
+const csv = (name, rows) => {if (!rows.length) return;const keys=Object.keys(rows[0]);const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';fs.writeFileSync('tmp/routing-audit/'+name+'.csv','\uFEFF'+[keys,...rows.map(r=>keys.map(k=>r[k]))].map(r=>r.map(q).join(',')).join('\n'));};
+const result = {};
+for (const [company, {state, deliveries}] of Object.entries(require('../tmp/routing-audit/snapshot.json'))) {
+  const db = storage.exports.normalizeDatabase(structuredClone(state));
+  const contacts=db.masterContacts, dues=db.dueRecords, managers=db.salespersons;
+  const cm=groups(contacts,c=>norm(c.dealerCode));
+  const mapping=contacts.map(c=>{
+    const sp=managers.find(s=>s.id===c.salespersonId);
+    const expectedCode=raw(c,'manager code'),expectedName=raw(c,'manager name'),expectedEmail=raw(c,'manger mail id');
+    const records=dues.filter(d=>norm(d.dealerCode)===norm(c.dealerCode)&&d.amount>0);
+    const reports=managers.filter(s=>records.some(d=>(s.dealerCodes||[]).some(code=>norm(code)===norm(d.dealerCode))||d.salespersonId===s.id||norm(d.salespersonName)===norm(s.name)));
+    return {company, dealerCode:c.dealerCode,dealer:c.companyName,expectedManagerCode:expectedCode,expectedManager:expectedName,expectedEmail,actualManagerCode:sp?.employeeId,actualManager:c.salespersonName,actualEmail:c.salespersonEmail,areaManager:c.areaManagerName,areaEmail:c.areaManagerEmail,managerMismatch:norm(expectedName)!==norm(c.salespersonName)||norm(expectedEmail)!==norm(c.salespersonEmail)|| (!!expectedCode&&norm(expectedCode)!==norm(sp?.employeeId)),outstandingInvoices:records.length,reportGroups:reports.map(s=>s.employeeId+' '+s.name).join('; '),reportEmails:unique(reports.map(s=>s.email)).join('; '),historicalReportDelivery:'Not recorded per manager'};
+  });
+  const reportRows=managers.map(s=>{const rs=dues.filter(d=>d.amount>0&&((s.dealerCodes||[]).some(code=>norm(code)===norm(d.dealerCode))||d.salespersonId===s.id||norm(d.salespersonName)===norm(s.name)));const codes=unique(rs.map(d=>norm(d.dealerCode)));return {code:s.employeeId,name:s.name,email:s.email,dealers:codes.length,invoices:rs.length,areaEmails:unique(contacts.filter(c=>codes.includes(norm(c.dealerCode))).map(c=>c.areaManagerEmail).filter(Boolean)).join('; ')};});
+  const matchIssues=dues.flatMap(d=>{const c=findMatchingMasterContact(d,contacts);const stored=contacts.find(c=>c.id===d.matchedContactId);const issues=[];if(!c)issues.push('No matched contact');if(c&&norm(c.dealerCode)!==norm(d.dealerCode))issues.push('Resolver dealer code mismatch');if(stored&&norm(stored.dealerCode)!==norm(d.dealerCode))issues.push('Stored contact dealer code mismatch');if(c&&norm(d.matchedEmail)!==norm(c.email))issues.push('Stored email differs from resolver');return issues.length?[{dealerCode:d.dealerCode,dealer:d.companyName,invoice:d.invoiceNumber,issues:issues.join('; '),resolvedCode:c?.dealerCode,resolvedName:c?.companyName}]:[];});
+  const start='2026-12-10T18:30:00.000Z';
+  const logs=[...groups([...state.reminderLogs,...deliveries.map(d=>({...d,id:d._id}))],l=>l.id).values()].map(a=>Object.assign({},...a)).filter(l=>(l.sentAt||l.attemptedAt||l.scheduledFor||l.createdAt)>=start);
+  const comparisons=logs.map(l=>{const cs=cm.get(norm(l.dealerCode))||[];const normalizeRecipient=v=>l.channel==='email'?unique(String(v||'').toLowerCase().split(/[,;\s]+/).filter(Boolean)).sort().join(';'):String(v||'').replace(/\D/g,'').slice(-10);const expected=unique(cs.map(c=>l.channel==='email'?c.email:l.channel==='whatsapp'?c.whatsapp:c.sms));return {date:l.sentAt||l.attemptedAt||l.createdAt,code:l.dealerCode,dealer:l.dealerName,channel:l.channel,status:l.status,recipient:l.recipient,currentMasterRecipients:expected.join('; '),comparison:cs.length===0?'No code in current master':expected.some(e=>normalizeRecipient(e)===normalizeRecipient(l.recipient))?'Matches current master':'DIFFERS from current master',failure:l.failureReason};});
+  const duplicateCodes=[...cm].filter(([k,a])=>k&&a.length>1).map(([code,cs])=>({code,rows:cs.length,names:unique(cs.map(c=>c.companyName)),managers:unique(cs.map(c=>raw(c,'manager code'))),emails:unique(cs.map(c=>c.email)),phones:unique(cs.map(c=>c.whatsapp))}));
+  const overlapping=[...groups(managers.flatMap(s=>s.dealerCodes.map(code=>({code:norm(code),manager:s.employeeId+' '+s.name}))),r=>r.code)].filter(([k,a])=>a.length>1).map(([code,a])=>({code,managers:a.map(r=>r.manager)}));
+  const identities=[...groups(contacts,c=>norm(raw(c,'manager code')))].map(([code,cs])=>({code,names:unique(cs.map(c=>raw(c,'manager name'))),emails:unique(cs.map(c=>raw(c,'manger mail id')))})).filter(g=>g.names.length>1||g.emails.length>1);
+  result[company]={counts:{contacts:contacts.length,dues:dues.length,managers:managers.length},managerMismatches:mapping.filter(r=>r.managerMismatch),duplicateCodes,overlapping,identities,reportRows,matchIssueCount:matchIssues.length,matchIssues,reminderStatus:Object.fromEntries([...groups(comparisons,l=>l.status)].map(([k,v])=>[k,v.length])),recipientDifferences:comparisons.filter(l=>l.comparison!=='Matches current master'),jagdamba:comparisons.filter(l=>/jagdamba/i.test(l.dealer)),recentAudits:state.auditLogs.filter(a=>a.timestamp>=start).map(a=>({time:a.timestamp,action:a.action,status:a.status,details:a.details}))};
+  csv(company+'-all-dealer-mappings',mapping);csv(company+'-manager-report-routing',reportRows);csv(company+'-reminders-since-dec11',comparisons);csv(company+'-contact-match-issues',matchIssues);
+}
+fs.writeFileSync('tmp/routing-audit/findings.json',JSON.stringify(result,null,2));
+for(const [co,r] of Object.entries(result)) console.log(JSON.stringify({company:co,counts:r.counts,managerMismatchRows:r.managerMismatches.length,managerMismatchDealers:unique(r.managerMismatches.map(x=>x.dealerCode)).length,duplicateCodes:r.duplicateCodes,overlapping:r.overlapping,identities:r.identities,reportRows:r.reportRows,matchIssueCount:r.matchIssueCount,reminderStatus:r.reminderStatus,recipientDifferences:r.recipientDifferences,jagdamba:r.jagdamba}));

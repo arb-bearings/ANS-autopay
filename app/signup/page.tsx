@@ -2,13 +2,8 @@
 
 import Link from "next/link";
 import { PasswordInput } from "@/components/password-input";
-import { useState, Suspense } from "react";
+import { Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-
-const COMPANIES = [
-  { code: "ARB", label: "ARB Bearings" },
-  { code: "LUB", label: "ARB Lubricants" }
-] as const;
 
 function StatusBannerInner() {
   const params = useSearchParams();
@@ -25,8 +20,6 @@ function StatusBannerInner() {
 }
 
 export default function SignupPage() {
-  const [activeCompany, setActiveCompany] = useState<"ARB" | "LUB">("ARB");
-
   return (
     <main className="auth-shell">
       <section className="auth-layout">
@@ -34,17 +27,17 @@ export default function SignupPage() {
           <Link href="/" className="brand-lockup">
             <span className="brand-mark" />
             <span className="brand-text">
-              <span className="brand-title">Auto Payment Reminder</span>
-              <span className="brand-subtitle">Finance workflow platform</span>
+              <span className="brand-title">ANS Autopay</span>
+              <span className="brand-subtitle">ANS Bearings finance platform</span>
             </span>
           </Link>
 
           <div className="auth-showcase-content">
             <p className="eyebrow">Create account</p>
-            <h1>Set up a reminder workspace your team can actually use every day.</h1>
+            <h1>Set up your ANS Autopay reminder workspace.</h1>
             <p>
-              Start with your existing files, keep your contact sheet intact, and unlock a more
-              structured follow-up flow for collections.
+              Start with your existing ANS Bearings files, keep your contact sheet intact, and
+              unlock a more structured follow-up flow for collections.
             </p>
 
             <div className="auth-bullet-list">
@@ -56,35 +49,18 @@ export default function SignupPage() {
         </aside>
 
         <section className="auth-panel">
-          <p className="eyebrow">Signup</p>
+          <p className="eyebrow">ANS Autopay Signup</p>
           <h2>Launch your reminder workspace</h2>
           <p className="hero-copy">
-            Select your company workspace to create your account in the isolated database.
+            Create your account in the dedicated ANS Bearings database.
           </p>
-
-          {/* Company Workspace Tabs */}
-          <div className="company-tabs" role="tablist" aria-label="Company workspace">
-            {COMPANIES.map((c) => (
-              <button
-                key={c.code}
-                type="button"
-                role="tab"
-                aria-selected={activeCompany === c.code}
-                className={`company-tab${activeCompany === c.code ? " is-active" : ""}`}
-                onClick={() => setActiveCompany(c.code)}
-              >
-                <span className="company-tab-dot" />
-                {c.label}
-              </button>
-            ))}
-          </div>
 
           <Suspense>
             <StatusBannerInner />
           </Suspense>
 
           <form action="/api/auth/signup" method="post" className="form-stack">
-            <input type="hidden" name="company" value={activeCompany} />
+            <input type="hidden" name="company" value="ANS" />
 
             <label className="field">
               <span>Full Name</span>
@@ -102,7 +78,7 @@ export default function SignupPage() {
             </label>
 
             <button className="button full-width" type="submit">
-              Create account in {COMPANIES.find((c) => c.code === activeCompany)?.label}
+              Create ANS Autopay Account
             </button>
           </form>
 

@@ -12,7 +12,7 @@ export async function POST(request: Request) {
   const name = String(formData.get("name") || "").trim();
   const email = String(formData.get("email") || "").trim();
   const password = String(formData.get("password") || "");
-  const companyParam = String(formData.get("company") || "ARB").trim();
+  const companyParam = String(formData.get("company") || "ANS").trim();
   const companyCode = normalizeCompanyCode(companyParam);
   const companyMeta = SUPPORTED_COMPANIES.find((c) => c.code === companyCode) ?? SUPPORTED_COMPANIES[0];
 

@@ -1,0 +1,1630 @@
+{
+  "ARB": {
+    "counts": {
+      "contacts": 633,
+      "dues": 2522,
+      "managers": 17
+    },
+    "managerMismatches": [
+      {
+        "company": "ARB",
+        "dealerCode": "D26958",
+        "dealer": "Bearing House Katni",
+        "expectedManagerCode": "ST001",
+        "expectedManager": "ARIF KHAN",
+        "expectedEmail": "arif@arb-bearings.com",
+        "actualManagerCode": "ST002",
+        "actualManager": "GOURAV KUMAR YAGNIK",
+        "actualEmail": "G.yagnik@arb-bearings.com",
+        "areaManager": "HARSH BHOMIA",
+        "areaEmail": "harsh@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 6,
+        "reportGroups": "ST001 ARIF KHAN; ST002 GOURAV KUMAR YAGNIK",
+        "reportEmails": "arif@arb-bearings.com; G.yagnik@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D23439",
+        "dealer": "Shree Jagdamba Trading Co",
+        "expectedManagerCode": "ST014",
+        "expectedManager": "BHASIN SIR",
+        "expectedEmail": "gsbhasin@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 73,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26960 C",
+        "dealer": "MAYUR SALES AGENCY",
+        "expectedManagerCode": "ST005",
+        "expectedManager": "JAYANTI PARMAR",
+        "expectedEmail": "jayanti@arb-bearings.com",
+        "actualManager": "JAYANTI PARMAR",
+        "actualEmail": "jayanti@arb-bearings.com",
+        "areaManager": "HARSH BHOMIA",
+        "areaEmail": "harsh@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST005 JAYANTI PARMAR",
+        "reportEmails": "jayanti@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D23107",
+        "dealer": "Dd Auto Parts",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 14,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D23348",
+        "dealer": "Precission Engineering Works",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 6,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D23515",
+        "dealer": "Techno India",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D23524",
+        "dealer": "Ubh Industries",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D23416",
+        "dealer": "Sdm Automobiles New",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 11,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26946",
+        "dealer": "Udai Trading Company",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26938",
+        "dealer": "Ashok Auto Agency",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D25840",
+        "dealer": "P.K. Sons Agricultural Goods",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26938",
+        "dealer": "Ashok Auto Agency",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26946",
+        "dealer": "Udai Trading Company",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26967",
+        "dealer": "L A and Co Automobiles Private Limited",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 2,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26971",
+        "dealer": "Shree Hari Automotive",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 4,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26979",
+        "dealer": "Kamla Marketing",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D261023",
+        "dealer": "Roshni Auto Agency",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D261032",
+        "dealer": "TECHNO (INDIA) ENERGY SERVICES LLP",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D23307",
+        "dealer": "Necon Engineering Co.",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D23071",
+        "dealer": "Bearing Trading Company",
+        "expectedManagerCode": "ST014",
+        "expectedManager": "BHASIN SIR",
+        "expectedEmail": "gsbhasin@arb-bearings.com",
+        "actualManagerCode": "ST007",
+        "actualManager": "RAHUL SRIVASTAV",
+        "actualEmail": "r.s@arb-bearings.com",
+        "areaManager": "HARSH BHOMIA",
+        "areaEmail": "harsh@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 25,
+        "reportGroups": "ST014 BHASIN SIR; ST007 RAHUL SRIVASTAV",
+        "reportEmails": "gsbhasin@arb-bearings.com; r.s@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D23540",
+        "dealer": "Vijay Sales Corporation Raipur",
+        "expectedManagerCode": "ST014",
+        "expectedManager": "BHASIN SIR",
+        "expectedEmail": "gsbhasin@arb-bearings.com",
+        "actualManagerCode": "ST007",
+        "actualManager": "RAHUL SRIVASTAV",
+        "actualEmail": "r.s@arb-bearings.com",
+        "areaManager": "HARSH BHOMIA",
+        "areaEmail": "harsh@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 7,
+        "reportGroups": "ST014 BHASIN SIR; ST007 RAHUL SRIVASTAV",
+        "reportEmails": "gsbhasin@arb-bearings.com; r.s@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D24737",
+        "dealer": "Shubhkamna Auto Agencies Pvt Ltd",
+        "expectedManagerCode": "ST014",
+        "expectedManager": "BHASIN SIR",
+        "expectedEmail": "gsbhasin@arb-bearings.com",
+        "actualManagerCode": "ST007",
+        "actualManager": "RAHUL SRIVASTAV",
+        "actualEmail": "r.s@arb-bearings.com",
+        "areaManager": "HARSH BHOMIA",
+        "areaEmail": "harsh@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D24760",
+        "dealer": "Shri Bhagwan Auto Distributors",
+        "expectedManagerCode": "ST014",
+        "expectedManager": "BHASIN SIR",
+        "expectedEmail": "gsbhasin@arb-bearings.com",
+        "actualManagerCode": "ST007",
+        "actualManager": "RAHUL SRIVASTAV",
+        "actualEmail": "r.s@arb-bearings.com",
+        "areaManager": "HARSH BHOMIA",
+        "areaEmail": "harsh@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 5,
+        "reportGroups": "ST014 BHASIN SIR; ST007 RAHUL SRIVASTAV",
+        "reportEmails": "gsbhasin@arb-bearings.com; r.s@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D24729",
+        "dealer": "Raj Tractors",
+        "expectedManagerCode": "ST014",
+        "expectedManager": "BHASIN SIR",
+        "expectedEmail": "gsbhasin@arb-bearings.com",
+        "actualManagerCode": "ST007",
+        "actualManager": "RAHUL SRIVASTAV",
+        "actualEmail": "r.s@arb-bearings.com",
+        "areaManager": "HARSH BHOMIA",
+        "areaEmail": "harsh@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 5,
+        "reportGroups": "ST014 BHASIN SIR; ST007 RAHUL SRIVASTAV",
+        "reportEmails": "gsbhasin@arb-bearings.com; r.s@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26966",
+        "dealer": "Mahaveer Motors",
+        "expectedManagerCode": "ST014",
+        "expectedManager": "BHASIN SIR",
+        "expectedEmail": "gsbhasin@arb-bearings.com",
+        "actualManagerCode": "ST007",
+        "actualManager": "RAHUL SRIVASTAV",
+        "actualEmail": "r.s@arb-bearings.com",
+        "areaManager": "HARSH BHOMIA",
+        "areaEmail": "harsh@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST014 BHASIN SIR; ST007 RAHUL SRIVASTAV",
+        "reportEmails": "gsbhasin@arb-bearings.com; r.s@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D26987",
+        "dealer": "RIDHI SIDHI AUTOMOBILES ( ARB)",
+        "expectedManagerCode": "ST008",
+        "expectedManager": "RAMCHANDRA",
+        "expectedEmail": "rc_kar@arb-bearings.com",
+        "actualManagerCode": "ST015",
+        "actualManager": "PRAKASH SINHA",
+        "actualEmail": "prakash.pro@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST008 RAMCHANDRA; ST015 PRAKASH SINHA",
+        "reportEmails": "rc_kar@arb-bearings.com; prakash.pro@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D261041",
+        "dealer": "M/S. USHA AUTO AGENCY",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D261049",
+        "dealer": "M/S. AJEET LUBES",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D261050",
+        "dealer": "M R AUTOMOBILES",
+        "expectedManagerCode": "ST004",
+        "expectedManager": "NILAKAR RAJAN GHOSH",
+        "expectedEmail": "nilakar@arb-bearings.com",
+        "actualManagerCode": "ST004",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "N K JHA",
+        "areaEmail": "nk@arb-bearings.com",
+        "managerMismatch": true,
+        "outstandingInvoices": 1,
+        "reportGroups": "ST014 BHASIN SIR; ST004 BHASIN SIR",
+        "reportEmails": "gsbhasin@arb-bearings.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "ARB",
+        "dealerCode": "D261051 C",
+        "dealer": "PATHAK LUBRICANTS & SPARE PARTS",
+        "expectedManagerCode": "ST014",
+        "expectedManager": "BHASIN SIR",
+        "expectedEmail": "gsbhasin@arb-bearings.com",
+        "actualManager": "BHASIN SIR",
+        "actualEmail": "gsbhasin@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      }
+    ],
+    "duplicateCodes": [
+      {
+        "code": "d26936",
+        "rows": 2,
+        "names": [
+          "Shiv Auto Spares"
+        ],
+        "managers": [
+          "ST001"
+        ],
+        "emails": [
+          "rajeevrajani777@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26957",
+        "rows": 2,
+        "names": [
+          "Seema General Stores",
+          "M/S. Seema General Stores"
+        ],
+        "managers": [
+          "ST001"
+        ],
+        "emails": [
+          "aniljain500123@gmail.com"
+        ],
+        "phones": [
+          "9425918258",
+          ""
+        ]
+      },
+      {
+        "code": "d26943",
+        "rows": 2,
+        "names": [
+          "Jcoimpex Distributors Private Limited",
+          "Jcoimpex Distributors Pvt. Ltd."
+        ],
+        "managers": [
+          "ST001"
+        ],
+        "emails": [
+          "info@jcoimpex.com"
+        ],
+        "phones": [
+          "8989588063"
+        ]
+      },
+      {
+        "code": "d26958",
+        "rows": 2,
+        "names": [
+          "Bearing House Katni"
+        ],
+        "managers": [
+          "ST001",
+          "ST002"
+        ],
+        "emails": [
+          "kbtbearings@yahoo.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26952",
+        "rows": 2,
+        "names": [
+          "Raghuwanshi Automobiles"
+        ],
+        "managers": [
+          "ST002"
+        ],
+        "emails": [
+          "raghuwanshitractors@yahoo.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26944",
+        "rows": 2,
+        "names": [
+          "Satnam Bearings",
+          "M/S. Satnam Bearings"
+        ],
+        "managers": [
+          "ST002"
+        ],
+        "emails": [
+          "satnambearings@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26934",
+        "rows": 2,
+        "names": [
+          "Midland Auto Sales"
+        ],
+        "managers": [
+          "ST005"
+        ],
+        "emails": [
+          "midland4083@yahoo.in"
+        ],
+        "phones": [
+          "9265691349"
+        ]
+      },
+      {
+        "code": "d26933",
+        "rows": 2,
+        "names": [
+          "Zadap Enterprise",
+          "Zadap Enterprises"
+        ],
+        "managers": [
+          "ST005"
+        ],
+        "emails": [
+          "jehavicksrt@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26937",
+        "rows": 2,
+        "names": [
+          "Associated Bearing Co. Pvt. Ltd."
+        ],
+        "managers": [
+          "ST005"
+        ],
+        "emails": [
+          "abcpl1989@gmail.com"
+        ],
+        "phones": [
+          "9377964707"
+        ]
+      },
+      {
+        "code": "d26941",
+        "rows": 2,
+        "names": [
+          "Sunseed Solutions"
+        ],
+        "managers": [
+          "ST003"
+        ],
+        "emails": [
+          "aatifbulla@gmail.com",
+          "vishalraju.sharma@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d23072",
+        "rows": 2,
+        "names": [
+          "Bearings And Accessories Coimbatore"
+        ],
+        "managers": [
+          "ST006"
+        ],
+        "emails": [
+          "bnacbe@yahoo.co.in"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26946",
+        "rows": 2,
+        "names": [
+          "Udai Trading Company"
+        ],
+        "managers": [
+          "ST004"
+        ],
+        "emails": [
+          "udaitradingcompany2017@gmail.com"
+        ],
+        "phones": [
+          "9474290788",
+          ""
+        ]
+      },
+      {
+        "code": "d26938",
+        "rows": 2,
+        "names": [
+          "Ashok Auto Agency"
+        ],
+        "managers": [
+          "ST004"
+        ],
+        "emails": [
+          "ashokauto.ghy@gmail.com",
+          "ashakauto.ghy@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26987",
+        "rows": 2,
+        "names": [
+          "Ridhi Sidhi Automobiles",
+          "RIDHI SIDHI AUTOMOBILES ( ARB)"
+        ],
+        "managers": [
+          "ST015",
+          "ST008"
+        ],
+        "emails": [
+          "shailesh2445@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26939",
+        "rows": 2,
+        "names": [
+          "Shree Maruti Traders"
+        ],
+        "managers": [
+          "ST008"
+        ],
+        "emails": [
+          "motorsshreemaruti@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26940",
+        "rows": 2,
+        "names": [
+          "Vishal Auto Spare",
+          "Vishal Auto Spares"
+        ],
+        "managers": [
+          "ST009"
+        ],
+        "emails": [
+          "vishalraju.sharma@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26961",
+        "rows": 2,
+        "names": [
+          "Kay Kay Engineering Co",
+          "Kay Kay Engineering"
+        ],
+        "managers": [
+          "ST016"
+        ],
+        "emails": [
+          "kaykayengineering@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26953",
+        "rows": 2,
+        "names": [
+          "Gajanan Service Center"
+        ],
+        "managers": [
+          "ST016"
+        ],
+        "emails": [
+          "gajananvidhya123@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d26955",
+        "rows": 2,
+        "names": [
+          "Janta Electricals",
+          "Janta  Electricals"
+        ],
+        "managers": [
+          "ST013"
+        ],
+        "emails": [
+          "scgit100@gmail.com"
+        ],
+        "phones": [
+          "7250856041",
+          ""
+        ]
+      },
+      {
+        "code": "d26956",
+        "rows": 2,
+        "names": [
+          "Jharkhand Auto"
+        ],
+        "managers": [
+          "ST013"
+        ],
+        "emails": [
+          "mahtabansari0512@gmail.com"
+        ],
+        "phones": [
+          "7541092834",
+          ""
+        ]
+      },
+      {
+        "code": "d26945",
+        "rows": 2,
+        "names": [
+          "Kushawaha Tractor"
+        ],
+        "managers": [
+          "ST013"
+        ],
+        "emails": [
+          "kushwaha.piro@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      },
+      {
+        "code": "d261028",
+        "rows": 2,
+        "names": [
+          "M/S. Shaukat Auto Service",
+          "Shaukat Auto Service"
+        ],
+        "managers": [
+          "ST013"
+        ],
+        "emails": [
+          "shokatautoservice80@gmail.com"
+        ],
+        "phones": [
+          ""
+        ]
+      }
+    ],
+    "overlapping": [
+      {
+        "code": "d26958",
+        "managers": [
+          "ST001 ARIF KHAN",
+          "ST002 GOURAV KUMAR YAGNIK"
+        ]
+      },
+      {
+        "code": "d23071",
+        "managers": [
+          "ST014 BHASIN SIR",
+          "ST007 RAHUL SRIVASTAV"
+        ]
+      },
+      {
+        "code": "d23439",
+        "managers": [
+          "ST014 BHASIN SIR",
+          "ST004 BHASIN SIR"
+        ]
+      },
+      {
+        "code": "d23540",
+        "managers": [
+          "ST014 BHASIN SIR",
+          "ST007 RAHUL SRIVASTAV"
+        ]
+      },
+      {
+        "code": "d24729",
+        "managers": [
+          "ST014 BHASIN SIR",
+          "ST007 RAHUL SRIVASTAV"
+        ]
+      },
+      {
+        "code": "d24737",
+        "managers": [
+          "ST014 BHASIN SIR",
+          "ST007 RAHUL SRIVASTAV"
+        ]
+      },
+      {
+        "code": "d24760",
+        "managers": [
+          "ST014 BHASIN SIR",
+          "ST007 RAHUL SRIVASTAV"
+        ]
+      },
+      {
+        "code": "d26966",
+        "managers": [
+          "ST014 BHASIN SIR",
+          "ST007 RAHUL SRIVASTAV"
+        ]
+      },
+      {
+        "code": "d26960",
+        "managers": [
+          "ST005 JAYANTI PARMAR",
+          "ST005 JAYANTI PARMAR"
+        ]
+      },
+      {
+        "code": "d26987",
+        "managers": [
+          "ST008 RAMCHANDRA",
+          "ST015 PRAKASH SINHA"
+        ]
+      },
+      {
+        "code": "d261052",
+        "managers": [
+          "ST011 SUDHAKAR GAUR",
+          "ST016 SUDHAKAR GAUR MH"
+        ]
+      }
+    ],
+    "identities": [
+      {
+        "code": "st004",
+        "names": [
+          "BHASIN SIR",
+          "NILAKAR RAJAN GHOSH"
+        ],
+        "emails": [
+          "gsbhasin@arb-bearings.com",
+          "nilakar@arb-bearings.com"
+        ]
+      }
+    ],
+    "reportRows": [
+      {
+        "code": "ST001",
+        "name": "ARIF KHAN",
+        "email": "arif@arb-bearings.com",
+        "dealers": 20,
+        "invoices": 89,
+        "areaEmails": "harsh@arb-bearings.com"
+      },
+      {
+        "code": "ST014",
+        "name": "BHASIN SIR",
+        "email": "gsbhasin@arb-bearings.com",
+        "dealers": 33,
+        "invoices": 259,
+        "areaEmails": "nk@arb-bearings.com; harsh@arb-bearings.com"
+      },
+      {
+        "code": "ST002",
+        "name": "GOURAV KUMAR YAGNIK",
+        "email": "G.yagnik@arb-bearings.com",
+        "dealers": 18,
+        "invoices": 97,
+        "areaEmails": "harsh@arb-bearings.com"
+      },
+      {
+        "code": "ST005",
+        "name": "JAYANTI PARMAR",
+        "email": "jayanti@arb-bearings.com",
+        "dealers": 21,
+        "invoices": 104,
+        "areaEmails": "harsh@arb-bearings.com"
+      },
+      {
+        "code": "ST003",
+        "name": "LEKHRAJ SHARMA",
+        "email": "lrsharma@arb-bearings.com",
+        "dealers": 62,
+        "invoices": 346,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST006",
+        "name": "MUTHUKUMARAN.R",
+        "email": "Muthu@arb-bearings.com",
+        "dealers": 43,
+        "invoices": 157,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST004",
+        "name": "BHASIN SIR",
+        "email": "gsbhasin@arb-bearings.com",
+        "dealers": 28,
+        "invoices": 216,
+        "areaEmails": "nk@arb-bearings.com"
+      },
+      {
+        "code": "ST007",
+        "name": "RAHUL SRIVASTAV",
+        "email": "r.s@arb-bearings.com",
+        "dealers": 5,
+        "invoices": 43,
+        "areaEmails": "harsh@arb-bearings.com"
+      },
+      {
+        "code": "ST008",
+        "name": "RAMCHANDRA",
+        "email": "rc_kar@arb-bearings.com",
+        "dealers": 30,
+        "invoices": 131,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST012",
+        "name": "S. VIJAYAKUMAR",
+        "email": "s.vijay@arb-bearings.com",
+        "dealers": 49,
+        "invoices": 226,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST009",
+        "name": "SANJAY KUMAR",
+        "email": "sanjaykanpur@arb-bearings.com",
+        "dealers": 28,
+        "invoices": 158,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST010",
+        "name": "SANJAY MITTAL",
+        "email": "sanjay.mittal@arb-bearings.com",
+        "dealers": 43,
+        "invoices": 326,
+        "areaEmails": "harsh@arb-bearings.com"
+      },
+      {
+        "code": "ST011",
+        "name": "SUDHAKAR GAUR",
+        "email": "sudhakar@arb-bearings.com",
+        "dealers": 10,
+        "invoices": 26,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST013",
+        "name": "VIPIN SHARMA",
+        "email": "v_kumar@arb-bearings.com",
+        "dealers": 48,
+        "invoices": 255,
+        "areaEmails": "nk@arb-bearings.com"
+      },
+      {
+        "code": "ST015",
+        "name": "PRAKASH SINHA",
+        "email": "prakash.pro@arb-bearings.com",
+        "dealers": 14,
+        "invoices": 33,
+        "areaEmails": ""
+      },
+      {
+        "code": "n-k-jha",
+        "name": "N K JHA",
+        "email": "nk@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST016",
+        "name": "SUDHAKAR GAUR MH",
+        "email": "sudhakar@arb-bearings.com",
+        "dealers": 40,
+        "invoices": 110,
+        "areaEmails": "harsh@arb-bearings.com"
+      }
+    ],
+    "matchIssueCount": 4,
+    "matchIssues": [
+      {
+        "dealerCode": "D23625",
+        "dealer": "Mauskan Automobiles",
+        "invoice": "6100/25.11.2026/P-4/GREASE",
+        "issues": "No matched contact"
+      },
+      {
+        "dealerCode": "D25890",
+        "dealer": "Tathagat Sales Agency",
+        "invoice": "31.08.2026",
+        "issues": "No matched contact"
+      },
+      {
+        "dealerCode": "",
+        "dealer": "Tathagat Sales Agency",
+        "invoice": "6210/30.11.2026/P-4/CLUTCH",
+        "issues": "No matched contact"
+      },
+      {
+        "dealerCode": "",
+        "dealer": "Narayan Enterprises",
+        "invoice": "BR/26-27/0607",
+        "issues": "No matched contact"
+      }
+    ],
+    "reminderStatus": {
+      "sent": 172
+    },
+    "recipientDifferences": [],
+    "jagdamba": [
+      {
+        "date": "2026-12-12T10:48:43.452Z",
+        "code": "D23197",
+        "dealer": "Jagdamba Bearings",
+        "channel": "email",
+        "status": "sent",
+        "recipient": "jagdambabrgs@gmail.com",
+        "currentMasterRecipients": "jagdambabrgs@gmail.com",
+        "comparison": "Matches current master",
+        "failure": ""
+      }
+    ],
+    "recentAudits": [
+      {
+        "time": "2026-12-11T12:26:40.563Z",
+        "action": "Login",
+        "status": "success",
+        "details": "61.246.36.237"
+      },
+      {
+        "time": "2026-12-11T12:28:11.245Z",
+        "action": "Database Upload",
+        "status": "success",
+        "details": "Due upload saved 2558 rows."
+      },
+      {
+        "time": "2026-12-11T12:28:52.407Z",
+        "action": "Reminder Dispatch",
+        "status": "success",
+        "details": "Generated 5 reminders for matched contacts."
+      },
+      {
+        "time": "2026-12-11T12:34:14.502Z",
+        "action": "Logout",
+        "status": "success",
+        "details": "61.246.36.237"
+      },
+      {
+        "time": "2026-12-12T10:43:56.967Z",
+        "action": "Login",
+        "status": "success",
+        "details": "61.246.36.237"
+      },
+      {
+        "time": "2026-12-12T10:45:11.472Z",
+        "action": "Database Upload",
+        "status": "success",
+        "details": "Due upload saved 2540 rows."
+      },
+      {
+        "time": "2026-12-12T10:45:49.256Z",
+        "action": "Reminder Dispatch",
+        "status": "success",
+        "details": "Generated 131 reminders for matched contacts."
+      },
+      {
+        "time": "2026-12-12T10:51:37.615Z",
+        "action": "Logout",
+        "status": "success",
+        "details": "61.246.36.237"
+      },
+      {
+        "time": "2026-12-14T12:14:39.271Z",
+        "action": "Login",
+        "status": "success",
+        "details": "61.246.36.237"
+      },
+      {
+        "time": "2026-12-14T12:15:46.199Z",
+        "action": "Database Upload",
+        "status": "success",
+        "details": "Due upload saved 2522 rows."
+      },
+      {
+        "time": "2026-12-14T12:16:35.176Z",
+        "action": "Reminder Dispatch",
+        "status": "success",
+        "details": "Generated 36 reminders for matched contacts."
+      },
+      {
+        "time": "2026-12-14T12:22:35.872Z",
+        "action": "Logout",
+        "status": "success",
+        "details": "61.246.36.237"
+      },
+      {
+        "time": "2026-12-14T16:02:57.229Z",
+        "action": "Login",
+        "status": "success",
+        "details": "122.183.40.18"
+      },
+      {
+        "time": "2026-12-15T06:04:46.204Z",
+        "action": "Login",
+        "status": "success",
+        "details": "122.183.40.18"
+      }
+    ]
+  },
+  "LUB": {
+    "counts": {
+      "contacts": 241,
+      "dues": 2,
+      "managers": 16
+    },
+    "managerMismatches": [
+      {
+        "company": "LUB",
+        "dealerCode": "LUB-D1001",
+        "dealer": "Aman Kumar Enterprises (ARB Lubricants Dealer)",
+        "expectedManagerCode": "",
+        "expectedManager": "",
+        "expectedEmail": "",
+        "actualManager": "Aman Kumar",
+        "actualEmail": "amankumarschool7@gmail.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 2,
+        "reportGroups": "sp-aman-01 Aman Kumar",
+        "reportEmails": "amankumarschool7@gmail.com",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "LUB",
+        "dealerCode": "A26220",
+        "dealer": "Aruna Enterprises",
+        "expectedManagerCode": "ST003",
+        "expectedManager": "LEKHRAJ",
+        "expectedEmail": "",
+        "actualManagerCode": "ST003",
+        "actualManager": "LEKHRAJ",
+        "actualEmail": "lrsharma@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "LUB",
+        "dealerCode": "A26226",
+        "dealer": "ASIAN ENTERPRISES",
+        "expectedManagerCode": "ST015",
+        "expectedManager": "Rajeev OEM",
+        "expectedEmail": "",
+        "actualManagerCode": "ST015",
+        "actualManager": "Rajeev OEM",
+        "actualEmail": "rajeev@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "LUB",
+        "dealerCode": "A26221",
+        "dealer": "BEARING HOUSE",
+        "expectedManagerCode": "ST003",
+        "expectedManager": "LEKHRAJ",
+        "expectedEmail": "",
+        "actualManagerCode": "ST003",
+        "actualManager": "LEKHRAJ",
+        "actualEmail": "lrsharma@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "LUB",
+        "dealerCode": "A26209",
+        "dealer": "JAI GURUDEV INDUSTRIES",
+        "expectedManagerCode": "ST015",
+        "expectedManager": "Rajeev OEM",
+        "expectedEmail": "",
+        "actualManagerCode": "ST015",
+        "actualManager": "Rajeev OEM",
+        "actualEmail": "rajeev@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "LUB",
+        "dealerCode": "A26215",
+        "dealer": "SHIV OIL STORE",
+        "expectedManagerCode": "ST003",
+        "expectedManager": "LEKHRAJ",
+        "expectedEmail": "",
+        "actualManagerCode": "ST003",
+        "actualManager": "LEKHRAJ",
+        "actualEmail": "lrsharma@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "LUB",
+        "dealerCode": "A26246",
+        "dealer": "SHIVAYA TRADERS",
+        "expectedManagerCode": "ST003",
+        "expectedManager": "LEKHRAJ",
+        "expectedEmail": "",
+        "actualManagerCode": "ST003",
+        "actualManager": "LEKHRAJ",
+        "actualEmail": "lrsharma@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "LUB",
+        "dealerCode": "A26208",
+        "dealer": "SUDARSHAN MARKETING",
+        "expectedManagerCode": "ST001",
+        "expectedManager": "ARIF KHAN",
+        "expectedEmail": "",
+        "actualManagerCode": "ST001",
+        "actualManager": "ARIF KHAN",
+        "actualEmail": "arif@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      },
+      {
+        "company": "LUB",
+        "dealerCode": "A26223",
+        "dealer": "SUNDAR ENGINEERING PARKS",
+        "expectedManagerCode": "ST006",
+        "expectedManager": "MUTHUKUMARAN",
+        "expectedEmail": "",
+        "actualManagerCode": "ST006",
+        "actualManager": "MUTHUKUMARAN",
+        "actualEmail": "Muthu@arb-bearings.com",
+        "areaManager": "",
+        "areaEmail": "",
+        "managerMismatch": true,
+        "outstandingInvoices": 0,
+        "reportGroups": "",
+        "reportEmails": "",
+        "historicalReportDelivery": "Not recorded per manager"
+      }
+    ],
+    "duplicateCodes": [],
+    "overlapping": [],
+    "identities": [
+      {
+        "code": "st015",
+        "names": [
+          "Rajeev OEM"
+        ],
+        "emails": [
+          "rajeev@arb-bearings.com",
+          ""
+        ]
+      },
+      {
+        "code": "st006",
+        "names": [
+          "MUTHUKUMARAN"
+        ],
+        "emails": [
+          "Muthu@arb-bearings.com",
+          ""
+        ]
+      },
+      {
+        "code": "st003",
+        "names": [
+          "LEKHRAJ"
+        ],
+        "emails": [
+          "lrsharma@arb-bearings.com",
+          ""
+        ]
+      },
+      {
+        "code": "st001",
+        "names": [
+          "ARIF KHAN"
+        ],
+        "emails": [
+          "arif@arb-bearings.com",
+          ""
+        ]
+      }
+    ],
+    "reportRows": [
+      {
+        "code": "sp-aman-01",
+        "name": "Aman Kumar",
+        "email": "amankumarschool7@gmail.com",
+        "dealers": 1,
+        "invoices": 2,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST013",
+        "name": "VIPIN SHARMA",
+        "email": "v_kumar@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST009",
+        "name": "SANJAY KUMAR",
+        "email": "sanjaykanpur@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST010",
+        "name": "SANJAY MITTAL",
+        "email": "sanjay.mittal@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST015",
+        "name": "Rajeev OEM",
+        "email": "rajeev@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST006",
+        "name": "MUTHUKUMARAN",
+        "email": "Muthu@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST002",
+        "name": "GAURAV YAGNIK",
+        "email": "G.yagnik@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST003",
+        "name": "LEKHRAJ",
+        "email": "lrsharma@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST012",
+        "name": "VIJAY",
+        "email": "s.vijay@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST016",
+        "name": "ASHOK SHUKLA",
+        "email": "ashok.lube@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST014",
+        "name": "SHYAM SUNDAR GIRI",
+        "email": "shyamgiri12@icloud.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST011",
+        "name": "SUDHAKAR",
+        "email": "sudhakar@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST001",
+        "name": "ARIF KHAN",
+        "email": "arif@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST005",
+        "name": "JAYANTI PARMAR",
+        "email": "jayanti@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST004",
+        "name": "NILAKAR GHOSH",
+        "email": "",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      },
+      {
+        "code": "ST008",
+        "name": "RAMCHNDER",
+        "email": "rc_kar@arb-bearings.com",
+        "dealers": 0,
+        "invoices": 0,
+        "areaEmails": ""
+      }
+    ],
+    "matchIssueCount": 0,
+    "matchIssues": [],
+    "reminderStatus": {},
+    "recipientDifferences": [],
+    "jagdamba": [],
+    "recentAudits": []
+  }
+}
