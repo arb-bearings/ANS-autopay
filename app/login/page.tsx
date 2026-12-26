@@ -28,7 +28,7 @@ export default function LoginPage() {
             <span className="brand-mark" />
             <span className="brand-text">
               <span className="brand-title">ANS Autopay</span>
-              <span className="brand-subtitle">ANS Bearings finance platform</span>
+              <span className="brand-subtitle">ANS PETRO PVT LTD finance platform</span>
             </span>
           </Link>
 
@@ -36,7 +36,7 @@ export default function LoginPage() {
             <p className="eyebrow">Welcome back</p>
             <h1>Step into the ANS Autopay reminder control room.</h1>
             <p>
-              Review ANS Bearings dues, manage templates, and send payment reminders with
+              Review ANS PETRO PVT LTD dues, manage templates, and send payment reminders with
               confidence from one focused workspace.
             </p>
 
@@ -63,7 +63,7 @@ export default function LoginPage() {
           <p className="eyebrow">ANS Autopay Login</p>
           <h2>Access your reminder dashboard</h2>
           <p className="hero-copy">
-            Sign in with your ANS Bearings credentials to continue.
+            Sign in with your ANS PETRO PVT LTD credentials to continue.
           </p>
 
           <Suspense>

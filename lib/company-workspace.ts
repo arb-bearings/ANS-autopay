@@ -1,14 +1,14 @@
 import type { AppDatabase, User } from "@/lib/types";
 import { slugify } from "@/lib/utils";
 
-// ─── Supported Company Workspace (Single Workspace: ANS Bearings) ──────────────
+// ─── Supported Company Workspace (Single Workspace: ANS PETRO PVT LTD) ─────────
 
 export const SUPPORTED_COMPANIES = [
   {
     code: "ANS",
-    slug: "ans-bearings",
-    label: "ANS Bearings",
-    fullName: "ANS Bearings Private Limited",
+    slug: "ans-petro",
+    label: "ANS PETRO PVT LTD",
+    fullName: "ANS PETRO PVT LTD",
     dbEnvVar: "MONGODB_DB",
     defaultDbName: "ANS"
   }
@@ -37,7 +37,7 @@ export function normalizeCompanyCode(_value?: string): CompanyCode {
 
 export function getCompanyWorkspaceId(companyName: string) {
   const slug = slugify(companyName || "");
-  return `company:${slug || "ans-bearings"}`;
+  return `company:${slug || "ans-petro"}`;
 }
 
 export function getCompanyUsers(database: AppDatabase, _companyName: string) {
@@ -56,6 +56,8 @@ export function getCompanyWorkspaceContext(database: AppDatabase, companyName: s
     null;
 
   const commonAliases = [
+    "company:ans-petro",
+    "company:ans-petro-pvt-ltd",
     "company:ans-bearings",
     "company:ans-bearings-private-limited",
     "company:ans-bearing-pvt-limited"

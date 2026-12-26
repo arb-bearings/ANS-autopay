@@ -54,7 +54,7 @@ export function DashboardClientShell({
   const visibleAdminSections = adminSections.filter(
     (item) => !item.superAdminOnly || userRole === "super_admin"
   );
-  const companyLabel = "ANS Bearings";
+  const companyLabel = "ANS PETRO PVT LTD";
   const canonicalCompanyName = resolveCompanyFullName(companyCode);
   const navItems: Array<{ href: Route; label: string }> = [
     { href: "/dashboard", label: "Dashboard" },

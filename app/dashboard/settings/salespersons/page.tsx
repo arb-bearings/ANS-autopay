@@ -94,7 +94,7 @@ export default async function SalespersonPage({
             </label>
             <label className="field">
               <span>Back office CC email</span>
-              <input name="backOfficeEmail" type="email" placeholder="e.g. sales@ans-bearings.com" />
+              <input name="backOfficeEmail" type="email" placeholder="e.g. sales@ans-petro.com" />
             </label>
             <label className="field">
               <span>Dealer codes</span>
@@ -210,7 +210,7 @@ export default async function SalespersonPage({
                   name="backOfficeEmail"
                   type="email"
                   defaultValue={editSalesperson.backOfficeEmail || ""}
-                  placeholder="e.g. sales@ans-bearings.com"
+                  placeholder="e.g. sales@ans-petro.com"
                 />
               </label>
               <label className="field">

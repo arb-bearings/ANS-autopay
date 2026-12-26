@@ -614,8 +614,8 @@ async function ensureDatabaseDocument(companyCode: CompanyCode = "ANS") {
     return collection;
   }
 
-  // Initialize a fresh, isolated ANS Bearings database document
-  const defaults = createDefaultRuleSet("company:ans-bearings");
+  // Initialize a fresh, isolated ANS PETRO PVT LTD database document
+  const defaults = createDefaultRuleSet("company:ans-petro");
   const initialDb: AppDatabase = {
     ...defaultDatabase,
     reminderRules: defaults.rules,
@@ -648,6 +648,7 @@ function migrateTemplates(db: AppDatabase): AppDatabase {
   const LEGACY_COMPANY_NAMES = [
     "ARB Bearings Limited",
     "ARB Bearings Private Limited",
+    "ANS Bearings",
     "ANS Bearings Private Limited",
     "ANS Lubricants",
     "ANS Lubricants Private Limited",

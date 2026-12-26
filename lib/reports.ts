@@ -82,8 +82,13 @@ async function sendReportEmail(
       : undefined
   });
 
+  const rawFromEmail = (settings.senderEmail || settings.smtpFrom || "").trim();
+  const formattedFrom = rawFromEmail && !rawFromEmail.includes("<")
+    ? `"ANS PETRO PVT LTD" <${rawFromEmail}>`
+    : rawFromEmail;
+
   await transporter.sendMail({
-    from: settings.senderEmail || settings.smtpFrom,
+    from: formattedFrom,
     to,
     cc: cc && cc.length > 0 ? cc : undefined,
     subject,
@@ -146,7 +151,7 @@ export function buildDailyActivityReportHtml(input: {
     topOutstanding,
     topOverdue,
     rules,
-    companyName = "ARB Bearings Private Limited"
+    companyName = "ANS PETRO PVT LTD"
   } = input;
   const reportDate = new Date(day);
   const currency = dues[0]?.currency || "INR";
@@ -726,7 +731,7 @@ export function buildSalespersonSummaryHtml(
   dues: DueRecord[],
   sentLogs: ReminderLog[] = [],
   rules?: ReminderRule[],
-  companyName = "ARB Bearings Private Limited"
+  companyName = "ANS PETRO PVT LTD"
 ) {
   const currency = dues[0]?.currency || "INR";
   const today = new Date();
@@ -877,7 +882,7 @@ export function buildSalespersonSummaryHtml(
                     📎 <strong>PDF Report Attached:</strong> Please find all the details of each dealer in the PDF attached. This is an auto-generated email.
                   </div>
                   <div style="margin-top:12px;font-size:11px;color:#94a3b8;line-height:1.4;">
-                    ${escapeHtml(companyName)} Auto Payment Reminder System • Automated Daily Management Report
+                    ${escapeHtml(companyName)} — ANS Autopay • Automated Daily Management Report
                   </div>
                 </div>
 

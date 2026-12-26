@@ -235,7 +235,7 @@ function buildPaymentSummary(due: DueRecord, allDuesForDealer: DueRecord[]): Pay
 }
 
 function buildReplacements(context: ReminderContext, senderCompany: string) {
-  const actualSenderCompany = senderCompany || "ANS Bearings Private Limited";
+  const actualSenderCompany = senderCompany || "ANS PETRO PVT LTD";
   const extracted = extractDealerCodeAndName(
     context.due.dealerCode || context.due.customerCode || "",
     context.due.companyName || ""
@@ -1689,8 +1689,13 @@ async function sendEmail(
     }
   }
 
+  const rawFromEmail = (settings.senderEmail || settings.smtpFrom || "").trim();
+  const formattedFrom = rawFromEmail && !rawFromEmail.includes("<")
+    ? `"ANS PETRO PVT LTD" <${rawFromEmail}>`
+    : rawFromEmail;
+
   await transporter.sendMail({
-    from: settings.senderEmail || settings.smtpFrom,
+    from: formattedFrom,
     to,
     cc,
     subject: log.subject,
@@ -1875,7 +1880,7 @@ export async function getEmailContentForLog(
     rawCompanyName.toLowerCase().includes(c.slug.toLowerCase()) ||
     rawCompanyName.toLowerCase() === c.fullName.toLowerCase()
   );
-  const senderCompany = resolveCompanyFullName(normalizeCompanyCode(rawCompanyName || "ANS")) || matchedCompany?.fullName || rawCompanyName || "ANS Bearings Private Limited";
+  const senderCompany = resolveCompanyFullName(normalizeCompanyCode(rawCompanyName || "ANS")) || matchedCompany?.fullName || rawCompanyName || "ANS PETRO PVT LTD";
 
   const replacements = buildReplacements(
     { due, contact, rule, template, cdEvaluation, billAgeDays: log.billAgeDays, paymentSummary },

@@ -28,7 +28,7 @@ export default function SignupPage() {
             <span className="brand-mark" />
             <span className="brand-text">
               <span className="brand-title">ANS Autopay</span>
-              <span className="brand-subtitle">ANS Bearings finance platform</span>
+              <span className="brand-subtitle">ANS PETRO PVT LTD finance platform</span>
             </span>
           </Link>
 
@@ -36,7 +36,7 @@ export default function SignupPage() {
             <p className="eyebrow">Create account</p>
             <h1>Set up your ANS Autopay reminder workspace.</h1>
             <p>
-              Start with your existing ANS Bearings files, keep your contact sheet intact, and
+              Start with your existing ANS PETRO PVT LTD files, keep your contact sheet intact, and
               unlock a more structured follow-up flow for collections.
             </p>
 
@@ -52,7 +52,7 @@ export default function SignupPage() {
           <p className="eyebrow">ANS Autopay Signup</p>
           <h2>Launch your reminder workspace</h2>
           <p className="hero-copy">
-            Create your account in the dedicated ANS Bearings database.
+            Create your account in the dedicated ANS PETRO PVT LTD database.
           </p>
 
           <Suspense>

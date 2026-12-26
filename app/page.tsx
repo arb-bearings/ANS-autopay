@@ -48,7 +48,7 @@ export default function HomePage() {
           <span className="brand-mark" />
           <span className="brand-text">
             <span className="brand-title">ANS Autopay</span>
-            <span className="brand-subtitle">ANS Bearings collections platform</span>
+            <span className="brand-subtitle">ANS PETRO PVT LTD collections platform</span>
           </span>
         </Link>
 
@@ -72,7 +72,7 @@ export default function HomePage() {
       <section id="home" className="landing-hero hero-frame">
         <div className="hero-copy-stack">
           <div>
-            <p className="eyebrow">ANS Autopay · ANS Bearings</p>
+            <p className="eyebrow">ANS Autopay · ANS PETRO PVT LTD</p>
             <h1 className="landing-title">
               Turn scattered Excel reminders into a confident collections workflow.
             </h1>
@@ -106,7 +106,7 @@ export default function HomePage() {
                 <span />
                 <span />
               </div>
-              <span className="preview-url">ans-autopay.ans-bearings</span>
+              <span className="preview-url">ans-autopay.ans-petro</span>
             </div>
 
             <div className="preview-grid">
@@ -278,10 +278,10 @@ export default function HomePage() {
             <span className="brand-mark" />
             <span className="brand-text">
               <span className="brand-title">ANS Autopay</span>
-              <span className="brand-subtitle">ANS Bearings collections platform</span>
+              <span className="brand-subtitle">ANS PETRO PVT LTD collections platform</span>
             </span>
           </div>
-          <p>Built exclusively for ANS Bearings to manage payment follow-ups with Excel-first workflows.</p>
+          <p>Built exclusively for ANS PETRO PVT LTD to manage payment follow-ups with Excel-first workflows.</p>
         </div>
 
         <div className="footer-links">

@@ -9,7 +9,7 @@ import type { AuthEvent, User, UserRole } from "@/lib/types";
 
 const sessionCookieName = "apr_session";
 
-// Single workspace: ANS Bearings
+// Single workspace: ANS PETRO PVT LTD
 const DEFAULT_COMPANY_CODE = "ANS" as const;
 const sessionDurationMs = 1000 * 60 * 60 * 24 * 14;
 const superAdminAccessEmails = [
