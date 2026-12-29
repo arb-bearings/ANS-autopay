@@ -7,6 +7,8 @@ import {
 import { recordAuditLog } from "@/lib/audit";
 import { sendPendingReminders } from "@/lib/reminder-engine";
 import { sendDailyActivityReport, sendSalespersonSummaries } from "@/lib/reports";
+import { readDatabase } from "@/lib/storage";
+import { filterSharedCompanyRecords, getCompanyWorkspaceContextForUser } from "@/lib/company-workspace";
 
 /**
  * POST /api/reminders/send-batch
@@ -59,7 +61,14 @@ export async function POST(request: NextRequest) {
     let managerReports = [] as Awaited<ReturnType<typeof sendSalespersonSummaries>>;
     let activityReport: { generated: boolean; sent: boolean; reason?: string } | null = null;
     if (sendReports) {
-      managerReports = await sendSalespersonSummaries(user, logs).catch((reportError) => {
+      const database = await readDatabase();
+      const workspace = getCompanyWorkspaceContextForUser(database, user);
+      const today = new Date().toISOString().slice(0, 10);
+      const allLogs = filterSharedCompanyRecords(database.reminderLogs, workspace.sharedOwnerIds);
+      const todaySentLogs = allLogs.filter(
+        (entry) => (entry.sentAt || entry.scheduledFor || entry.createdAt || "").slice(0, 10) === today && entry.status === "sent"
+      );
+      managerReports = await sendSalespersonSummaries(user, todaySentLogs.length > 0 ? todaySentLogs : logs).catch((reportError) => {
         console.error("Manager report dispatch failed after batch:", reportError);
         return [{ name: "Manager reports", email: "", generated: false, sent: false, status: "failed" as const, reason: reportError instanceof Error ? reportError.message : "Unexpected report error." }];
       });

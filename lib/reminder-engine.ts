@@ -733,7 +733,7 @@ export function buildReminderEmailHtml(log: ReminderLog, due: DueRecord, allDues
                 
                 <!-- Header Banner -->
                 <div class="header-box" style="padding:22px 24px;background:#0f766e;color:#ffffff;">
-                  <div style="font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#99f6e4;font-weight:700;">Payment Reminder</div>
+                  <div style="font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#99f6e4;font-weight:700;">ANS PETRO PVT LTD • Payment Reminder</div>
                   <h1 class="header-title" style="margin:6px 0 0;font-size:21px;line-height:1.25;color:#ffffff;font-weight:800;">Invoice ${escapeHtml(log.invoiceNumber || due.invoiceNumber || due.reference || "N/A")}</h1>
                   <div style="margin-top:4px;font-size:14px;color:#ccfbf1;font-weight:500;">${escapeHtml(due.companyName || "Customer")}</div>
                 </div>
@@ -772,7 +772,7 @@ export function buildReminderEmailHtml(log: ReminderLog, due: DueRecord, allDues
                   </div>
 
                   <div style="font-size:12px;color:#94a3b8;line-height:1.4;margin-top:20px;text-align:center;">
-                    This is an automated payment reminder. If you have already made the payment, please disregard this notice.
+                    This is an automated payment reminder from ANS PETRO PVT LTD. If you have already made the payment, please disregard this notice.
                   </div>
 
                 </div>

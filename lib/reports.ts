@@ -431,7 +431,7 @@ export function buildDailyActivityReportHtml(input: {
                   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border-collapse:collapse;">
                     <tr>
                       <td style="vertical-align:middle;">
-                        <div style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#94a3b8;font-weight:700;">Daily Activity Report</div>
+                        <div style="font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#94a3b8;font-weight:700;">${escapeHtml(companyName)} • Daily Activity Report</div>
                         <h1 class="header-title" style="margin:4px 0 0;font-size:26px;font-weight:800;color:#ffffff;line-height:1.15;">${escapeHtml(day)}</h1>
                       </td>
                       <td style="text-align:right;vertical-align:middle;">
@@ -644,7 +644,8 @@ export function buildSalespersonSummaryText(
   name: string,
   dues: DueRecord[],
   sentLogs: ReminderLog[] = [],
-  rules?: ReminderRule[]
+  rules?: ReminderRule[],
+  companyName = "ANS PETRO PVT LTD"
 ) {
   const currency = dues[0]?.currency || "INR";
   const today = new Date();
@@ -704,6 +705,7 @@ export function buildSalespersonSummaryText(
 
   return [
     `MANAGER OUTSTANDING & AGING REPORT`,
+    `Company: ${companyName}`,
     `Manager: ${name}`,
     `Date: ${formatDate(today.toISOString())}`,
     "",
@@ -722,7 +724,10 @@ export function buildSalespersonSummaryText(
     "--- AGING STAGE BREAKDOWN ---",
     bucketLines,
     "",
-    "Please find all the details of each dealer in the PDF attached. This is an auto-generated email."
+    "Please find all the details of each dealer in the PDF attached. This is an auto-generated email.",
+    "",
+    "Regards,",
+    companyName
   ].join("\n");
 }
 
@@ -810,7 +815,7 @@ export function buildSalespersonSummaryHtml(
 
                 <!-- Header -->
                 <div style="padding:24px 26px;background:#0f172a;color:#ffffff;">
-                  <div style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;font-weight:700;">MANAGER OUTSTANDING & AGING REPORT • ${escapeHtml(dayStr)}</div>
+                  <div style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;font-weight:700;">${escapeHtml(companyName)} • MANAGER OUTSTANDING & AGING REPORT • ${escapeHtml(dayStr)}</div>
                   <h1 style="margin:6px 0 0;font-size:22px;font-weight:800;color:#ffffff;line-height:1.2;">${escapeHtml(name)}</h1>
                 </div>
 
@@ -1139,7 +1144,13 @@ export async function sendSalespersonSummaries(user: ReportUser, sentLogs: Remin
         settings,
         [email],
         `Manager Outstanding & Aging Report - ${name}`,
-        buildSalespersonSummaryText(name, records, salespersonLogs, database.reminderRules),
+        buildSalespersonSummaryText(
+          name,
+          records,
+          salespersonLogs,
+          database.reminderRules,
+          resolveCompanyFullName(user.companyName)
+        ),
         buildSalespersonSummaryHtml(
           name,
           records,
